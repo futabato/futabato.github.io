@@ -1,0 +1,52 @@
+[
+  {
+    "title": "第326回 サンタはいつやってくる！？スペシャル！",
+    "link": "https://www.tsujileaks.com/?p=2422",
+    "source": "セキュリティのアレ",
+    "published": "2026-12-01T11:00:29+00:00",
+    "summary_ja": "・Initial Access, Tactic TA0001 – Enterprise | MITRE ATT&CK® ・「セキュリティのアレ」の3人が事例から導く、サプライチェーン攻撃対策の楔：TeamPCPによる攻撃の構造も解説 – ＠IT ・User Execution, Technique T1204 – Enterprise | MITRE ATT&CK® ・Troy Hunt: Her",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "CISA warns of hackers using AI tools to target federal agencies",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-01T10:47:28+00:00",
+    "summary_ja": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+    "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+    "source": "The Hacker News",
+    "published": "2026-12-01T10:23:27+00:00",
+    "summary_ja": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In c",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+    "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+    "source": "The Hacker News",
+    "published": "2026-12-01T09:37:01+00:00",
+    "summary_ja": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by A",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+    "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+    "source": "The Hacker News",
+    "published": "2026-12-01T07:38:25+00:00",
+    "summary_ja": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday.",
+    "tags": [
+      "news"
+    ]
+  }
+]

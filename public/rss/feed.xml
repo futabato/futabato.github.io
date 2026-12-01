@@ -3,22 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-11-30T03:55:42Z</updated>
+  <updated>2026-12-01T11:27:39Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>Defending against ARTEX with Microsoft Perception</title>
-    <link href="https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/" rel="alternate"/>
-    <id>urn:ai-security-digest:5e2510ff7137a948</id>
-    <published>2026-11-29T18:15:41Z</published>
-    <updated>2026-11-29T18:15:41Z</updated>
-    <content type="html">&lt;p&gt;ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perceptio&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Microsoft Security Blog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;vendor&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="vendor"/>
+    <title>第326回 サンタはいつやってくる！？スペシャル！</title>
+    <link href="https://www.tsujileaks.com/?p=2422" rel="alternate"/>
+    <id>urn:ai-security-digest:538803c166c5b21a</id>
+    <published>2026-12-01T11:00:29Z</published>
+    <updated>2026-12-01T11:00:29Z</updated>
+    <content type="html">&lt;p&gt;・Initial Access, Tactic TA0001 – Enterprise | MITRE ATT&amp;amp;CK® ・「セキュリティのアレ」の3人が事例から導く、サプライチェーン攻撃対策の楔：TeamPCPによる攻撃の構造も解説 – ＠IT ・User Execution, Technique T1204 – Enterprise | MITRE ATT&amp;amp;CK® ・Troy Hunt: Her&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; セキュリティのアレ&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
     <source>
-      <title>Microsoft Security Blog</title>
+      <title>セキュリティのアレ</title>
+    </source>
+  </entry>
+  <entry>
+    <title>CISA warns of hackers using AI tools to target federal agencies</title>
+    <link href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/" rel="alternate"/>
+    <id>urn:ai-security-digest:33ee4ab8eb0b1185</id>
+    <published>2026-12-01T10:47:28Z</published>
+    <updated>2026-12-01T10:47:28Z</updated>
+    <content type="html">&lt;p&gt;The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies&amp;#x27; networks. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>Bleeping Computer</title>
+    </source>
+  </entry>
+  <entry>
+    <title>ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets</title>
+    <link href="https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html" rel="alternate"/>
+    <id>urn:ai-security-digest:956b0d2e2aecd3cf</id>
+    <published>2026-12-01T10:23:27Z</published>
+    <updated>2026-12-01T10:23:27Z</updated>
+    <content type="html">&lt;p&gt;ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In c&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Hacker News</title>
+    </source>
+  </entry>
+  <entry>
+    <title>New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners</title>
+    <link href="https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html" rel="alternate"/>
+    <id>urn:ai-security-digest:cab8c362c90d91f6</id>
+    <published>2026-12-01T09:37:01Z</published>
+    <updated>2026-12-01T09:37:01Z</updated>
+    <content type="html">&lt;p&gt;Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by A&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Hacker News</title>
+    </source>
+  </entry>
+  <entry>
+    <title>USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login</title>
+    <link href="https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html" rel="alternate"/>
+    <id>urn:ai-security-digest:60f5397ddda86f7e</id>
+    <published>2026-12-01T07:38:25Z</published>
+    <updated>2026-12-01T07:38:25Z</updated>
+    <content type="html">&lt;p&gt;A crafted USB device can make an unpatched Linux machine run an attacker&amp;#x27;s command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Hacker News</title>
     </source>
   </entry>
 </feed>
