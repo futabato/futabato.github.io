@@ -1,0 +1,52 @@
+[
+  {
+    "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-02T17:18:56+00:00",
+    "summary_ja": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint w",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "AI cyberattacks are getting more capable, warns UK security institute",
+    "link": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
+    "source": "The Record by Recorded Future",
+    "published": "2026-12-02T14:02:00+00:00",
+    "summary_ja": "Britain’s AI Security Institute tested OpenAI's GPT-6 Astra and GPT-6.2 Astra in its cyber range and they solved the challenge \"in every completed run.\"",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+    "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+    "source": "The Hacker News",
+    "published": "2026-12-02T13:30:23+00:00",
+    "summary_ja": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execu",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Defense Critical Infrastructure Community Coordination Guide",
+    "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+    "source": "CISA Alerts",
+    "published": "2026-12-02T12:00:00+00:00",
+    "summary_ja": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, ",
+    "tags": [
+      "policy"
+    ]
+  },
+  {
+    "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+    "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+    "source": "The Hacker News",
+    "published": "2026-12-02T11:30:00+00:00",
+    "summary_ja": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to ",
+    "tags": [
+      "news"
+    ]
+  }
+]

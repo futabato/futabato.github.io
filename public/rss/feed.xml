@@ -3,67 +3,67 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-01T11:27:39Z</updated>
+  <updated>2026-12-02T17:59:27Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>第326回 サンタはいつやってくる！？スペシャル！</title>
-    <link href="https://www.tsujileaks.com/?p=2422" rel="alternate"/>
-    <id>urn:ai-security-digest:538803c166c5b21a</id>
-    <published>2026-12-01T11:00:29Z</published>
-    <updated>2026-12-01T11:00:29Z</updated>
-    <content type="html">&lt;p&gt;・Initial Access, Tactic TA0001 – Enterprise | MITRE ATT&amp;amp;CK® ・「セキュリティのアレ」の3人が事例から導く、サプライチェーン攻撃対策の楔：TeamPCPによる攻撃の構造も解説 – ＠IT ・User Execution, Technique T1204 – Enterprise | MITRE ATT&amp;amp;CK® ・Troy Hunt: Her&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; セキュリティのアレ&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>セキュリティのアレ</title>
-    </source>
-  </entry>
-  <entry>
-    <title>CISA warns of hackers using AI tools to target federal agencies</title>
-    <link href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/" rel="alternate"/>
-    <id>urn:ai-security-digest:33ee4ab8eb0b1185</id>
-    <published>2026-12-01T10:47:28Z</published>
-    <updated>2026-12-01T10:47:28Z</updated>
-    <content type="html">&lt;p&gt;The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies&amp;#x27; networks. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>AI Agents Are Turning the Open Web Into a Checkpoint Web</title>
+    <link href="https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/" rel="alternate"/>
+    <id>urn:ai-security-digest:fc8927f715533687</id>
+    <published>2026-12-02T17:18:56Z</published>
+    <updated>2026-12-02T17:18:56Z</updated>
+    <content type="html">&lt;p&gt;AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the &amp;quot;checkpoint w&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>Bleeping Computer</title>
     </source>
   </entry>
   <entry>
-    <title>ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets</title>
-    <link href="https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html" rel="alternate"/>
-    <id>urn:ai-security-digest:956b0d2e2aecd3cf</id>
-    <published>2026-12-01T10:23:27Z</published>
-    <updated>2026-12-01T10:23:27Z</updated>
-    <content type="html">&lt;p&gt;ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In c&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>AI cyberattacks are getting more capable, warns UK security institute</title>
+    <link href="https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra" rel="alternate"/>
+    <id>urn:ai-security-digest:ed545c3695111a17</id>
+    <published>2026-12-02T14:02:00Z</published>
+    <updated>2026-12-02T14:02:00Z</updated>
+    <content type="html">&lt;p&gt;Britain’s AI Security Institute tested OpenAI&amp;#x27;s GPT-6 Astra and GPT-6.2 Astra in its cyber range and they solved the challenge &amp;quot;in every completed run.&amp;quot;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Record by Recorded Future</title>
+    </source>
+  </entry>
+  <entry>
+    <title>New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation</title>
+    <link href="https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html" rel="alternate"/>
+    <id>urn:ai-security-digest:1cb738e4608141f5</id>
+    <published>2026-12-02T13:30:23Z</published>
+    <updated>2026-12-02T13:30:23Z</updated>
+    <content type="html">&lt;p&gt;The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execu&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Hacker News</title>
     </source>
   </entry>
   <entry>
-    <title>New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners</title>
-    <link href="https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html" rel="alternate"/>
-    <id>urn:ai-security-digest:cab8c362c90d91f6</id>
-    <published>2026-12-01T09:37:01Z</published>
-    <updated>2026-12-01T09:37:01Z</updated>
-    <content type="html">&lt;p&gt;Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by A&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
+    <title>Defense Critical Infrastructure Community Coordination Guide</title>
+    <link href="https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide" rel="alternate"/>
+    <id>urn:ai-security-digest:eaf1c02649a94fcb</id>
+    <published>2026-12-02T12:00:00Z</published>
+    <updated>2026-12-02T12:00:00Z</updated>
+    <content type="html">&lt;p&gt;Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; CISA Alerts&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;policy&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="policy"/>
     <source>
-      <title>The Hacker News</title>
+      <title>CISA Alerts</title>
     </source>
   </entry>
   <entry>
-    <title>USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login</title>
-    <link href="https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html" rel="alternate"/>
-    <id>urn:ai-security-digest:60f5397ddda86f7e</id>
-    <published>2026-12-01T07:38:25Z</published>
-    <updated>2026-12-01T07:38:25Z</updated>
-    <content type="html">&lt;p&gt;A crafted USB device can make an unpatched Linux machine run an attacker&amp;#x27;s command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI</title>
+    <link href="https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html" rel="alternate"/>
+    <id>urn:ai-security-digest:504e9a3f9e6ce93b</id>
+    <published>2026-12-02T11:30:00Z</published>
+    <updated>2026-12-02T11:30:00Z</updated>
+    <content type="html">&lt;p&gt;Almost every time I talk with people about AI, it&amp;#x27;s being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Hacker News</title>
