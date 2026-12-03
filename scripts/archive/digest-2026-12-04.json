@@ -1,0 +1,52 @@
+[
+  {
+    "title": "American Bar Association battles AI-powered cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-03T21:39:06+00:00",
+    "summary_ja": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+    "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+    "source": "The Hacker News",
+    "published": "2026-12-03T18:23:43+00:00",
+    "summary_ja": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+    "source": "The Hacker News",
+    "published": "2026-12-03T17:45:35+00:00",
+    "summary_ja": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how different",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Port of Rotterdam investigating theft of employee data",
+    "link": "https://therecord.media/rotterdam-port-cyberattack-data",
+    "source": "The Record by Recorded Future",
+    "published": "2026-12-03T17:45:00+00:00",
+    "summary_ja": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+    "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+    "source": "The Hacker News",
+    "published": "2026-12-03T17:24:41+00:00",
+    "summary_ja": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key t",
+    "tags": [
+      "news"
+    ]
+  }
+]

@@ -3,67 +3,67 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-02T17:59:27Z</updated>
+  <updated>2026-12-03T21:57:58Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>AI Agents Are Turning the Open Web Into a Checkpoint Web</title>
-    <link href="https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/" rel="alternate"/>
-    <id>urn:ai-security-digest:fc8927f715533687</id>
-    <published>2026-12-02T17:18:56Z</published>
-    <updated>2026-12-02T17:18:56Z</updated>
-    <content type="html">&lt;p&gt;AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the &amp;quot;checkpoint w&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>American Bar Association battles AI-powered cyberattack</title>
+    <link href="https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/" rel="alternate"/>
+    <id>urn:ai-security-digest:0798c9cecb2de173</id>
+    <published>2026-12-03T21:39:06Z</published>
+    <updated>2026-12-03T21:39:06Z</updated>
+    <content type="html">&lt;p&gt;The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>Bleeping Computer</title>
     </source>
   </entry>
   <entry>
-    <title>AI cyberattacks are getting more capable, warns UK security institute</title>
-    <link href="https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra" rel="alternate"/>
-    <id>urn:ai-security-digest:ed545c3695111a17</id>
-    <published>2026-12-02T14:02:00Z</published>
-    <updated>2026-12-02T14:02:00Z</updated>
-    <content type="html">&lt;p&gt;Britain’s AI Security Institute tested OpenAI&amp;#x27;s GPT-6 Astra and GPT-6.2 Astra in its cyber range and they solved the challenge &amp;quot;in every completed run.&amp;quot;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>The Record by Recorded Future</title>
-    </source>
-  </entry>
-  <entry>
-    <title>New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation</title>
-    <link href="https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html" rel="alternate"/>
-    <id>urn:ai-security-digest:1cb738e4608141f5</id>
-    <published>2026-12-02T13:30:23Z</published>
-    <updated>2026-12-02T13:30:23Z</updated>
-    <content type="html">&lt;p&gt;The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execu&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets</title>
+    <link href="https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html" rel="alternate"/>
+    <id>urn:ai-security-digest:dcfb10888b4cb3bf</id>
+    <published>2026-12-03T18:23:43Z</published>
+    <updated>2026-12-03T18:23:43Z</updated>
+    <content type="html">&lt;p&gt;A critical flaw in the Linux kernel&amp;#x27;s Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Hacker News</title>
     </source>
   </entry>
   <entry>
-    <title>Defense Critical Infrastructure Community Coordination Guide</title>
-    <link href="https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide" rel="alternate"/>
-    <id>urn:ai-security-digest:eaf1c02649a94fcb</id>
-    <published>2026-12-02T12:00:00Z</published>
-    <updated>2026-12-02T12:00:00Z</updated>
-    <content type="html">&lt;p&gt;Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; CISA Alerts&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;policy&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="policy"/>
+    <title>ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories</title>
+    <link href="https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html" rel="alternate"/>
+    <id>urn:ai-security-digest:b49b0e0e128c415a</id>
+    <published>2026-12-03T17:45:35Z</published>
+    <updated>2026-12-03T17:45:35Z</updated>
+    <content type="html">&lt;p&gt;It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week&amp;#x27;s stories show just how different&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
     <source>
-      <title>CISA Alerts</title>
+      <title>The Hacker News</title>
     </source>
   </entry>
   <entry>
-    <title>Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI</title>
-    <link href="https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html" rel="alternate"/>
-    <id>urn:ai-security-digest:504e9a3f9e6ce93b</id>
-    <published>2026-12-02T11:30:00Z</published>
-    <updated>2026-12-02T11:30:00Z</updated>
-    <content type="html">&lt;p&gt;Almost every time I talk with people about AI, it&amp;#x27;s being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Port of Rotterdam investigating theft of employee data</title>
+    <link href="https://therecord.media/rotterdam-port-cyberattack-data" rel="alternate"/>
+    <id>urn:ai-security-digest:3a38bde4fefa12ea</id>
+    <published>2026-12-03T17:45:00Z</published>
+    <updated>2026-12-03T17:45:00Z</updated>
+    <content type="html">&lt;p&gt;The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Record by Recorded Future</title>
+    </source>
+  </entry>
+  <entry>
+    <title>8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware</title>
+    <link href="https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html" rel="alternate"/>
+    <id>urn:ai-security-digest:1d02f67ec82dda9c</id>
+    <published>2026-12-03T17:24:41Z</published>
+    <updated>2026-12-03T17:24:41Z</updated>
+    <content type="html">&lt;p&gt;An &amp;quot;active and evolving&amp;quot; campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim&amp;#x27;s Python dependencies as a key t&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Hacker News</title>
