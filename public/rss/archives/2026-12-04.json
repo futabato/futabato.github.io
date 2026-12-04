@@ -1,52 +1,52 @@
 [
   {
-    "title": "American Bar Association battles AI-powered cyberattack",
-    "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+    "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+    "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
     "source": "Bleeping Computer",
-    "published": "2026-12-03T21:39:06+00:00",
-    "summary_ja": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+    "published": "2026-12-04T08:38:40+00:00",
+    "summary_ja": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians",
     "tags": [
       "news"
     ]
   },
   {
-    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-    "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
     "source": "The Hacker News",
-    "published": "2026-12-03T18:23:43+00:00",
-    "summary_ja": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug",
+    "published": "2026-12-04T07:26:58+00:00",
+    "summary_ja": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company R",
     "tags": [
       "news"
     ]
   },
   {
-    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-    "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-    "source": "The Hacker News",
-    "published": "2026-12-03T17:45:35+00:00",
-    "summary_ja": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how different",
+    "title": "Reluplex made more practical: Leaky ReLU",
+    "link": "https://arxiv.org/abs/2612.04451",
+    "source": "arXiv cs.CR (Cryptography and Security)",
+    "published": "2026-12-04T05:00:00+00:00",
+    "summary_ja": "arXiv:2612.04451v1 Announce Type: new Abstract: In recent years, Deep Neural Networks (DNNs) have been experiencing rapid development and have been widely used in various fields. However, while DNNs h",
     "tags": [
-      "news"
+      "research"
     ]
   },
   {
-    "title": "Port of Rotterdam investigating theft of employee data",
-    "link": "https://therecord.media/rotterdam-port-cyberattack-data",
-    "source": "The Record by Recorded Future",
-    "published": "2026-12-03T17:45:00+00:00",
-    "summary_ja": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
+    "title": "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents",
+    "link": "https://arxiv.org/abs/2612.04546",
+    "source": "arXiv cs.CR (Cryptography and Security)",
+    "published": "2026-12-04T05:00:00+00:00",
+    "summary_ja": "arXiv:2612.04546v1 Announce Type: new Abstract: Agentic systems based on large language models (LLMs) have shown promise in vulnerability discovery. Extending them to entire repositories, however, req",
     "tags": [
-      "news"
+      "research"
     ]
   },
   {
-    "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-    "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-    "source": "The Hacker News",
-    "published": "2026-12-03T17:24:41+00:00",
-    "summary_ja": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key t",
+    "title": "Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them",
+    "link": "https://arxiv.org/abs/2612.04580",
+    "source": "arXiv cs.CR (Cryptography and Security)",
+    "published": "2026-12-04T05:00:00+00:00",
+    "summary_ja": "arXiv:2612.04580v1 Announce Type: new Abstract: Security benchmarks for AI agents report how often attacks succeed, and graders decide whether each attack worked. We ask whether those verdicts survive",
     "tags": [
-      "news"
+      "research"
     ]
   }
 ]
