@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+    "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+    "source": "Simon Willison's Weblog",
+    "published": "2026-12-04T23:34:10+00:00",
+    "summary_ja": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to W",
+    "tags": [
+      "ai_commentary"
+    ]
+  },
+  {
+    "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+    "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+    "source": "The Record by Recorded Future",
+    "published": "2026-12-04T21:00:00+00:00",
+    "summary_ja": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-04T19:18:19+00:00",
+    "summary_ja": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "November sponsors-only newsletter",
+    "link": "https://simonwillison.net/2026/Dec/4/november/",
+    "source": "Simon Willison's Weblog",
+    "published": "2026-12-04T18:48:52+00:00",
+    "summary_ja": "I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month: LLM inflection points at AIE Code Summit ",
+    "tags": [
+      "ai_commentary"
+    ]
+  },
+  {
+    "title": "Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた",
+    "link": "https://piyolog.hatenadiary.jp/entry/2026/12/05/032943",
+    "source": "piyolog",
+    "published": "2026-12-04T18:29:43+00:00",
+    "summary_ja": "2026年12月2日、Perplexityは自律型AIエージェントによる同社基盤への探索を検知して封じ込め、攻撃者のサーバーで他の企業を標的にした作戦も見つかったと公表しました。ここでは関連する情報をまとめます。 新規アカウントによる探索をログで検知 2026年10月下旬から11月上旬にかけ、攻撃者が自律型のLLMエージェントでPerplexityの基盤を探索し、クラウドとAIサービスの認証情報の",
+    "tags": [
+      "news"
+    ]
+  }
+]

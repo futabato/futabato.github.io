@@ -3,70 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-04T11:24:57Z</updated>
+  <updated>2026-12-05T04:02:51Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>Woolworths discloses data breach affecting up to 14 million Australians</title>
-    <link href="https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/" rel="alternate"/>
-    <id>urn:ai-security-digest:0b41cbeabbbbc739</id>
-    <published>2026-12-04T08:38:40Z</published>
-    <updated>2026-12-04T08:38:40Z</updated>
-    <content type="html">&lt;p&gt;Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</title>
+    <link href="https://simonwillison.net/2026/Dec/4/datasette-lite/" rel="alternate"/>
+    <id>urn:ai-security-digest:bd25c335c971292a</id>
+    <published>2026-12-04T23:34:10Z</published>
+    <updated>2026-12-04T23:34:10Z</updated>
+    <content type="html">&lt;p&gt;Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to W&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="ai_commentary"/>
+    <source>
+      <title>Simon Willison's Weblog</title>
+    </source>
+  </entry>
+  <entry>
+    <title>American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days</title>
+    <link href="https://therecord.media/american-bar-extended-website-outage-ai-attacks" rel="alternate"/>
+    <id>urn:ai-security-digest:f9d22bbd0a96111e</id>
+    <published>2026-12-04T21:00:00Z</published>
+    <updated>2026-12-04T21:00:00Z</updated>
+    <content type="html">&lt;p&gt;The ABA said its website has been subject to &amp;#x27;a high volume of AI-powered malicious activity&amp;quot; since November 24, and has no time frame for restoration.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Record by Recorded Future</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Critical JetBrains TeamCity flaw exploited to hijack build agents</title>
+    <link href="https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/" rel="alternate"/>
+    <id>urn:ai-security-digest:759baee8b3a13bdf</id>
+    <published>2026-12-04T19:18:19Z</published>
+    <updated>2026-12-04T19:18:19Z</updated>
+    <content type="html">&lt;p&gt;Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>Bleeping Computer</title>
     </source>
   </entry>
   <entry>
-    <title>New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets</title>
-    <link href="https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html" rel="alternate"/>
-    <id>urn:ai-security-digest:1d81972618967979</id>
-    <published>2026-12-04T07:26:58Z</published>
-    <updated>2026-12-04T07:26:58Z</updated>
-    <content type="html">&lt;p&gt;An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company R&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>November sponsors-only newsletter</title>
+    <link href="https://simonwillison.net/2026/Dec/4/november/" rel="alternate"/>
+    <id>urn:ai-security-digest:3b30c8abc8c2eb38</id>
+    <published>2026-12-04T18:48:52Z</published>
+    <updated>2026-12-04T18:48:52Z</updated>
+    <content type="html">&lt;p&gt;I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month: LLM inflection points at AIE Code Summit &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="ai_commentary"/>
+    <source>
+      <title>Simon Willison's Weblog</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた</title>
+    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/05/032943" rel="alternate"/>
+    <id>urn:ai-security-digest:bc73be72f4bfa770</id>
+    <published>2026-12-04T18:29:43Z</published>
+    <updated>2026-12-04T18:29:43Z</updated>
+    <content type="html">&lt;p&gt;2026年12月2日、Perplexityは自律型AIエージェントによる同社基盤への探索を検知して封じ込め、攻撃者のサーバーで他の企業を標的にした作戦も見つかったと公表しました。ここでは関連する情報をまとめます。 新規アカウントによる探索をログで検知 2026年10月下旬から11月上旬にかけ、攻撃者が自律型のLLMエージェントでPerplexityの基盤を探索し、クラウドとAIサービスの認証情報の&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; piyolog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
-      <title>The Hacker News</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Reluplex made more practical: Leaky ReLU</title>
-    <link href="https://arxiv.org/abs/2612.04451" rel="alternate"/>
-    <id>urn:ai-security-digest:dca904b59fa708f6</id>
-    <published>2026-12-04T05:00:00Z</published>
-    <updated>2026-12-04T05:00:00Z</updated>
-    <content type="html">&lt;p&gt;arXiv:2612.04451v1 Announce Type: new Abstract: In recent years, Deep Neural Networks (DNNs) have been experiencing rapid development and have been widely used in various fields. However, while DNNs h&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.CR (Cryptography and Security)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="research"/>
-    <source>
-      <title>arXiv cs.CR (Cryptography and Security)</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents</title>
-    <link href="https://arxiv.org/abs/2612.04546" rel="alternate"/>
-    <id>urn:ai-security-digest:ec2d2fa26339699c</id>
-    <published>2026-12-04T05:00:00Z</published>
-    <updated>2026-12-04T05:00:00Z</updated>
-    <content type="html">&lt;p&gt;arXiv:2612.04546v1 Announce Type: new Abstract: Agentic systems based on large language models (LLMs) have shown promise in vulnerability discovery. Extending them to entire repositories, however, req&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.CR (Cryptography and Security)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="research"/>
-    <source>
-      <title>arXiv cs.CR (Cryptography and Security)</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them</title>
-    <link href="https://arxiv.org/abs/2612.04580" rel="alternate"/>
-    <id>urn:ai-security-digest:f75b94675d938431</id>
-    <published>2026-12-04T05:00:00Z</published>
-    <updated>2026-12-04T05:00:00Z</updated>
-    <content type="html">&lt;p&gt;arXiv:2612.04580v1 Announce Type: new Abstract: Security benchmarks for AI agents report how often attacks succeed, and graders decide whether each attack worked. We ask whether those verdicts survive&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.CR (Cryptography and Security)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="research"/>
-    <source>
-      <title>arXiv cs.CR (Cryptography and Security)</title>
+      <title>piyolog</title>
     </source>
   </entry>
 </feed>
