@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+    "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "source": "Simon Willison's Weblog",
+    "published": "2026-12-05T23:57:34+00:00",
+    "summary_ja": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data h",
+    "tags": [
+      "ai_commentary"
+    ]
+  },
+  {
+    "title": "datasette-llm 0.2a0",
+    "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+    "source": "Simon Willison's Weblog",
+    "published": "2026-12-05T23:12:52+00:00",
+    "summary_ja": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which m",
+    "tags": [
+      "ai_commentary"
+    ]
+  },
+  {
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-05T20:33:30+00:00",
+    "summary_ja": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Quoting Joint statement from OpenAI and Anthropic",
+    "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+    "source": "Simon Willison's Weblog",
+    "published": "2026-12-05T18:13:53+00:00",
+    "summary_ja": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the und",
+    "tags": [
+      "ai_commentary"
+    ]
+  },
+  {
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "source": "The Hacker News",
+    "published": "2026-12-05T17:28:53+00:00",
+    "summary_ja": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Inves",
+    "tags": [
+      "news"
+    ]
+  }
+]
