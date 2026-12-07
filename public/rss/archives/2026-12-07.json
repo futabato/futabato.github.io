@@ -1,0 +1,52 @@
+[
+  {
+    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+    "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-06T21:27:55+00:00",
+    "summary_ja": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Liberty Mutual investigates data breach after hackers email customers",
+    "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-06T21:01:30+00:00",
+    "summary_ja": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their person",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "FBI urges automated defenses against AI-powered cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-06T17:23:14+00:00",
+    "summary_ja": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Monash IVF data breach exposes fertility, patient data",
+    "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-06T15:13:25+00:00",
+    "summary_ja": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた",
+    "link": "https://piyolog.hatenadiary.jp/entry/2026/12/06/182337",
+    "source": "piyolog",
+    "published": "2026-12-06T09:23:37+00:00",
+    "summary_ja": "2026年12月5日、OpenAIとAnthropicは両社の研究者がインターネットを守る暗号の一部の弱点をそれぞれ別に見つけたと公表しました。これに先立ち米政府は耐量子暗号への移行の加速を求め、ブラウザや認証局も対応を前倒ししています。ここでは関連する情報をまとめます。 AI企業が開示した暗号解析の進展とは何か OpenAIとAnthropicは12月5日、共同声明を公表。両社の研究者がここ数か",
+    "tags": [
+      "news"
+    ]
+  }
+]
