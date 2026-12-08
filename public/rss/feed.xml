@@ -3,70 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-07T03:58:39Z</updated>
+  <updated>2026-12-08T07:59:51Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers</title>
-    <link href="https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/" rel="alternate"/>
-    <id>urn:ai-security-digest:674808351629a9f0</id>
-    <published>2026-12-06T21:27:55Z</published>
-    <updated>2026-12-06T21:27:55Z</updated>
-    <content type="html">&lt;p&gt;An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to &amp;quot;hack back&amp;quot; and compromise the attacker&amp;#x27;s environment. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Fortra revokes all Cobalt Strike license keys after cyberattack</title>
+    <link href="https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/" rel="alternate"/>
+    <id>urn:ai-security-digest:b53db712d0ded943</id>
+    <published>2026-12-08T07:36:09Z</published>
+    <updated>2026-12-08T07:36:09Z</updated>
+    <content type="html">&lt;p&gt;Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &amp;quot;AI-driven cybersecurity event.&amp;quot; [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>Bleeping Computer</title>
     </source>
   </entry>
   <entry>
-    <title>Liberty Mutual investigates data breach after hackers email customers</title>
-    <link href="https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/" rel="alternate"/>
-    <id>urn:ai-security-digest:af75c21e0ebf65af</id>
-    <published>2026-12-06T21:01:30Z</published>
-    <updated>2026-12-06T21:01:30Z</updated>
-    <content type="html">&lt;p&gt;Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their person&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
+    <title>「ガバメントAI 源内 ガバナンス・セキュリティ・セーフティに関する基準（「源内基準」）」を更新しました</title>
+    <link href="https://www.digital.go.jp/policies/genai" rel="alternate"/>
+    <id>urn:ai-security-digest:0cef7f19910b927b</id>
+    <published>2026-12-08T06:00:00Z</published>
+    <updated>2026-12-08T06:00:00Z</updated>
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; デジタル庁&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;policy&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="policy"/>
     <source>
-      <title>Bleeping Computer</title>
+      <title>デジタル庁</title>
     </source>
   </entry>
   <entry>
-    <title>FBI urges automated defenses against AI-powered cyberattacks</title>
-    <link href="https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/" rel="alternate"/>
-    <id>urn:ai-security-digest:94f3bf2a7f05b04e</id>
-    <published>2026-12-06T17:23:14Z</published>
-    <updated>2026-12-06T17:23:14Z</updated>
-    <content type="html">&lt;p&gt;The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
+    <title>Why Personalized LLM Agents Fail at Implicit Preference Updates</title>
+    <link href="https://arxiv.org/abs/2612.06323" rel="alternate"/>
+    <id>urn:ai-security-digest:dff7648d0c6aa951</id>
+    <published>2026-12-08T05:00:00Z</published>
+    <updated>2026-12-08T05:00:00Z</updated>
+    <content type="html">&lt;p&gt;arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.AI (Artificial Intelligence)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="research"/>
     <source>
-      <title>Bleeping Computer</title>
+      <title>arXiv cs.AI (Artificial Intelligence)</title>
     </source>
   </entry>
   <entry>
-    <title>Monash IVF data breach exposes fertility, patient data</title>
-    <link href="https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/" rel="alternate"/>
-    <id>urn:ai-security-digest:e0730224fe35111a</id>
-    <published>2026-12-06T15:13:25Z</published>
-    <updated>2026-12-06T15:13:25Z</updated>
-    <content type="html">&lt;p&gt;Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
+    <title>How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram</title>
+    <link href="https://arxiv.org/abs/2612.06327" rel="alternate"/>
+    <id>urn:ai-security-digest:5bf6ba9b9a78018f</id>
+    <published>2026-12-08T05:00:00Z</published>
+    <updated>2026-12-08T05:00:00Z</updated>
+    <content type="html">&lt;p&gt;arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence di&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.AI (Artificial Intelligence)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="research"/>
     <source>
-      <title>Bleeping Computer</title>
+      <title>arXiv cs.AI (Artificial Intelligence)</title>
     </source>
   </entry>
   <entry>
-    <title>AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた</title>
-    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/06/182337" rel="alternate"/>
-    <id>urn:ai-security-digest:d93228069f6a29d8</id>
-    <published>2026-12-06T09:23:37Z</published>
-    <updated>2026-12-06T09:23:37Z</updated>
-    <content type="html">&lt;p&gt;2026年12月5日、OpenAIとAnthropicは両社の研究者がインターネットを守る暗号の一部の弱点をそれぞれ別に見つけたと公表しました。これに先立ち米政府は耐量子暗号への移行の加速を求め、ブラウザや認証局も対応を前倒ししています。ここでは関連する情報をまとめます。 AI企業が開示した暗号解析の進展とは何か OpenAIとAnthropicは12月5日、共同声明を公表。両社の研究者がここ数か&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; piyolog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
+    <title>SWO: Structured Workflow Optimization for Self-Improving AI Agents</title>
+    <link href="https://arxiv.org/abs/2612.06334" rel="alternate"/>
+    <id>urn:ai-security-digest:eecc466dfdd5758b</id>
+    <published>2026-12-08T05:00:00Z</published>
+    <updated>2026-12-08T05:00:00Z</updated>
+    <content type="html">&lt;p&gt;arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow comp&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.AI (Artificial Intelligence)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="research"/>
     <source>
-      <title>piyolog</title>
+      <title>arXiv cs.AI (Artificial Intelligence)</title>
     </source>
   </entry>
 </feed>

@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-08T07:36:09+00:00",
+    "summary_ja": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "「ガバメントAI 源内 ガバナンス・セキュリティ・セーフティに関する基準（「源内基準」）」を更新しました",
+    "link": "https://www.digital.go.jp/policies/genai",
+    "source": "デジタル庁",
+    "published": "2026-12-08T06:00:00+00:00",
+    "summary_ja": "",
+    "tags": [
+      "policy"
+    ]
+  },
+  {
+    "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+    "link": "https://arxiv.org/abs/2612.06323",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary_ja": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts th",
+    "tags": [
+      "research"
+    ]
+  },
+  {
+    "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+    "link": "https://arxiv.org/abs/2612.06327",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary_ja": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence di",
+    "tags": [
+      "research"
+    ]
+  },
+  {
+    "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+    "link": "https://arxiv.org/abs/2612.06334",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary_ja": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow comp",
+    "tags": [
+      "research"
+    ]
+  }
+]
