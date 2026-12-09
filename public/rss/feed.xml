@@ -3,70 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-08T07:59:51Z</updated>
+  <updated>2026-12-09T07:26:31Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>Fortra revokes all Cobalt Strike license keys after cyberattack</title>
-    <link href="https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/" rel="alternate"/>
-    <id>urn:ai-security-digest:b53db712d0ded943</id>
-    <published>2026-12-08T07:36:09Z</published>
-    <updated>2026-12-08T07:36:09Z</updated>
-    <content type="html">&lt;p&gt;Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &amp;quot;AI-driven cybersecurity event.&amp;quot; [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
+    <title>datasette 1.0a48</title>
+    <link href="https://simonwillison.net/2026/Dec/9/datasette/" rel="alternate"/>
+    <id>urn:ai-security-digest:8a7d1a62092ecfa4</id>
+    <published>2026-12-09T05:52:48Z</published>
+    <updated>2026-12-09T05:52:48Z</updated>
+    <content type="html">&lt;p&gt;Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. Th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="ai_commentary"/>
     <source>
-      <title>Bleeping Computer</title>
+      <title>Simon Willison's Weblog</title>
     </source>
   </entry>
   <entry>
-    <title>「ガバメントAI 源内 ガバナンス・セキュリティ・セーフティに関する基準（「源内基準」）」を更新しました</title>
-    <link href="https://www.digital.go.jp/policies/genai" rel="alternate"/>
-    <id>urn:ai-security-digest:0cef7f19910b927b</id>
-    <published>2026-12-08T06:00:00Z</published>
-    <updated>2026-12-08T06:00:00Z</updated>
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; デジタル庁&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;policy&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="policy"/>
-    <source>
-      <title>デジタル庁</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Why Personalized LLM Agents Fail at Implicit Preference Updates</title>
-    <link href="https://arxiv.org/abs/2612.06323" rel="alternate"/>
-    <id>urn:ai-security-digest:dff7648d0c6aa951</id>
-    <published>2026-12-08T05:00:00Z</published>
-    <updated>2026-12-08T05:00:00Z</updated>
-    <content type="html">&lt;p&gt;arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.AI (Artificial Intelligence)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Briber's Paradise: Bribing Digital Identities With Digital Currencies</title>
+    <link href="https://arxiv.org/abs/2612.11956" rel="alternate"/>
+    <id>urn:ai-security-digest:7901eee6fc01f773</id>
+    <published>2026-12-09T05:00:00Z</published>
+    <updated>2026-12-09T05:00:00Z</updated>
+    <content type="html">&lt;p&gt;arXiv:2612.11956v1 Announce Type: new Abstract: Digital identity systems are being deployed at national and supranational scale, with the European Union&amp;#x27;s Digital Identity Wallet (EUDIW) a prominent e&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.CR (Cryptography and Security)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
     <category term="research"/>
     <source>
-      <title>arXiv cs.AI (Artificial Intelligence)</title>
+      <title>arXiv cs.CR (Cryptography and Security)</title>
     </source>
   </entry>
   <entry>
-    <title>How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram</title>
-    <link href="https://arxiv.org/abs/2612.06327" rel="alternate"/>
-    <id>urn:ai-security-digest:5bf6ba9b9a78018f</id>
-    <published>2026-12-08T05:00:00Z</published>
-    <updated>2026-12-08T05:00:00Z</updated>
-    <content type="html">&lt;p&gt;arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence di&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.AI (Artificial Intelligence)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Selection Biases in LLM Attack Agents: Vulnerabilities as Deception Surfaces</title>
+    <link href="https://arxiv.org/abs/2612.12039" rel="alternate"/>
+    <id>urn:ai-security-digest:8019ca83fda92de9</id>
+    <published>2026-12-09T05:00:00Z</published>
+    <updated>2026-12-09T05:00:00Z</updated>
+    <content type="html">&lt;p&gt;arXiv:2612.12039v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used in offensive security workflows, where they may need to decide which vulnerability to investigate or &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.CR (Cryptography and Security)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
     <category term="research"/>
     <source>
-      <title>arXiv cs.AI (Artificial Intelligence)</title>
+      <title>arXiv cs.CR (Cryptography and Security)</title>
     </source>
   </entry>
   <entry>
-    <title>SWO: Structured Workflow Optimization for Self-Improving AI Agents</title>
-    <link href="https://arxiv.org/abs/2612.06334" rel="alternate"/>
-    <id>urn:ai-security-digest:eecc466dfdd5758b</id>
-    <published>2026-12-08T05:00:00Z</published>
-    <updated>2026-12-08T05:00:00Z</updated>
-    <content type="html">&lt;p&gt;arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow comp&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.AI (Artificial Intelligence)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations: A Benchmark Dataset</title>
+    <link href="https://arxiv.org/abs/2612.12073" rel="alternate"/>
+    <id>urn:ai-security-digest:1525c6fa51a01881</id>
+    <published>2026-12-09T05:00:00Z</published>
+    <updated>2026-12-09T05:00:00Z</updated>
+    <content type="html">&lt;p&gt;arXiv:2612.12073v1 Announce Type: new Abstract: The increasing adoption of IEC 61850-based digital substations has improved interoperability, automation, and operational efficiency in modern power sys&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.CR (Cryptography and Security)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
     <category term="research"/>
     <source>
-      <title>arXiv cs.AI (Artificial Intelligence)</title>
+      <title>arXiv cs.CR (Cryptography and Security)</title>
+    </source>
+  </entry>
+  <entry>
+    <title>PIDSBench: Towards Solid Ground for Evaluating Provenance-based Intrusion Detection</title>
+    <link href="https://arxiv.org/abs/2612.12181" rel="alternate"/>
+    <id>urn:ai-security-digest:588eb0e52500fa39</id>
+    <published>2026-12-09T05:00:00Z</published>
+    <updated>2026-12-09T05:00:00Z</updated>
+    <content type="html">&lt;p&gt;arXiv:2612.12181v1 Announce Type: new Abstract: Provenance-based intrusion detection has become an active research area in response to Advanced Persistent Threats (APTs). However, current evaluation p&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.CR (Cryptography and Security)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="research"/>
+    <source>
+      <title>arXiv cs.CR (Cryptography and Security)</title>
     </source>
   </entry>
 </feed>
