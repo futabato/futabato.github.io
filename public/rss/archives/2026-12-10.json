@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-10T09:44:22+00:00",
+    "summary_ja": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+    "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-10T08:01:11+00:00",
+    "summary_ja": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has open",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Quoting Claude Model 4",
+    "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+    "source": "Simon Willison's Weblog",
+    "published": "2026-12-10T07:35:15+00:00",
+    "summary_ja": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should no",
+    "tags": [
+      "ai_commentary"
+    ]
+  },
+  {
+    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+    "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+    "source": "The Hacker News",
+    "published": "2026-12-10T06:41:22+00:00",
+    "summary_ja": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said ",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+    "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+    "source": "The Hacker News",
+    "published": "2026-12-10T06:25:53+00:00",
+    "summary_ja": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2",
+    "tags": [
+      "news"
+    ]
+  }
+]

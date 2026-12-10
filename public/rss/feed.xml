@@ -3,70 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-09T07:26:31Z</updated>
+  <updated>2026-12-10T11:00:40Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>datasette 1.0a48</title>
-    <link href="https://simonwillison.net/2026/Dec/9/datasette/" rel="alternate"/>
-    <id>urn:ai-security-digest:8a7d1a62092ecfa4</id>
-    <published>2026-12-09T05:52:48Z</published>
-    <updated>2026-12-09T05:52:48Z</updated>
-    <content type="html">&lt;p&gt;Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. Th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Cisco warns of new Secure Email Gateway zero-day exploited in attacks</title>
+    <link href="https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/" rel="alternate"/>
+    <id>urn:ai-security-digest:94a96fdcf5d62cde</id>
+    <published>2026-12-10T09:44:22Z</published>
+    <updated>2026-12-10T09:44:22Z</updated>
+    <content type="html">&lt;p&gt;Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>Bleeping Computer</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Texas, Maryland confirm cyber incidents as unemployment sites go dark</title>
+    <link href="https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/" rel="alternate"/>
+    <id>urn:ai-security-digest:f956fb7669a3f649</id>
+    <published>2026-12-10T08:01:11Z</published>
+    <updated>2026-12-10T08:01:11Z</updated>
+    <content type="html">&lt;p&gt;The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has open&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>Bleeping Computer</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Quoting Claude Model 4</title>
+    <link href="https://simonwillison.net/2026/Dec/10/claude-model-4/" rel="alternate"/>
+    <id>urn:ai-security-digest:636c24a29654ccb3</id>
+    <published>2026-12-10T07:35:15Z</published>
+    <updated>2026-12-10T07:35:15Z</updated>
+    <content type="html">&lt;p&gt;If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should no&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
     <category term="ai_commentary"/>
     <source>
       <title>Simon Willison's Weblog</title>
     </source>
   </entry>
   <entry>
-    <title>Briber's Paradise: Bribing Digital Identities With Digital Currencies</title>
-    <link href="https://arxiv.org/abs/2612.11956" rel="alternate"/>
-    <id>urn:ai-security-digest:7901eee6fc01f773</id>
-    <published>2026-12-09T05:00:00Z</published>
-    <updated>2026-12-09T05:00:00Z</updated>
-    <content type="html">&lt;p&gt;arXiv:2612.11956v1 Announce Type: new Abstract: Digital identity systems are being deployed at national and supranational scale, with the European Union&amp;#x27;s Digital Identity Wallet (EUDIW) a prominent e&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.CR (Cryptography and Security)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="research"/>
+    <title>Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw</title>
+    <link href="https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html" rel="alternate"/>
+    <id>urn:ai-security-digest:37d2927d0d823757</id>
+    <published>2026-12-10T06:41:22Z</published>
+    <updated>2026-12-10T06:41:22Z</updated>
+    <content type="html">&lt;p&gt;Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
     <source>
-      <title>arXiv cs.CR (Cryptography and Security)</title>
+      <title>The Hacker News</title>
     </source>
   </entry>
   <entry>
-    <title>Selection Biases in LLM Attack Agents: Vulnerabilities as Deception Surfaces</title>
-    <link href="https://arxiv.org/abs/2612.12039" rel="alternate"/>
-    <id>urn:ai-security-digest:8019ca83fda92de9</id>
-    <published>2026-12-09T05:00:00Z</published>
-    <updated>2026-12-09T05:00:00Z</updated>
-    <content type="html">&lt;p&gt;arXiv:2612.12039v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used in offensive security workflows, where they may need to decide which vulnerability to investigate or &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.CR (Cryptography and Security)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="research"/>
+    <title>F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability</title>
+    <link href="https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html" rel="alternate"/>
+    <id>urn:ai-security-digest:dfc768aefd1c4745</id>
+    <published>2026-12-10T06:25:53Z</published>
+    <updated>2026-12-10T06:25:53Z</updated>
+    <content type="html">&lt;p&gt;Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
     <source>
-      <title>arXiv cs.CR (Cryptography and Security)</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations: A Benchmark Dataset</title>
-    <link href="https://arxiv.org/abs/2612.12073" rel="alternate"/>
-    <id>urn:ai-security-digest:1525c6fa51a01881</id>
-    <published>2026-12-09T05:00:00Z</published>
-    <updated>2026-12-09T05:00:00Z</updated>
-    <content type="html">&lt;p&gt;arXiv:2612.12073v1 Announce Type: new Abstract: The increasing adoption of IEC 61850-based digital substations has improved interoperability, automation, and operational efficiency in modern power sys&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.CR (Cryptography and Security)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="research"/>
-    <source>
-      <title>arXiv cs.CR (Cryptography and Security)</title>
-    </source>
-  </entry>
-  <entry>
-    <title>PIDSBench: Towards Solid Ground for Evaluating Provenance-based Intrusion Detection</title>
-    <link href="https://arxiv.org/abs/2612.12181" rel="alternate"/>
-    <id>urn:ai-security-digest:588eb0e52500fa39</id>
-    <published>2026-12-09T05:00:00Z</published>
-    <updated>2026-12-09T05:00:00Z</updated>
-    <content type="html">&lt;p&gt;arXiv:2612.12181v1 Announce Type: new Abstract: Provenance-based intrusion detection has become an active research area in response to Advanced Persistent Threats (APTs). However, current evaluation p&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.CR (Cryptography and Security)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="research"/>
-    <source>
-      <title>arXiv cs.CR (Cryptography and Security)</title>
+      <title>The Hacker News</title>
     </source>
   </entry>
 </feed>
