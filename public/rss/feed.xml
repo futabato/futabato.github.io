@@ -3,67 +3,67 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-10T11:00:40Z</updated>
+  <updated>2026-12-11T11:54:16Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>Cisco warns of new Secure Email Gateway zero-day exploited in attacks</title>
-    <link href="https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/" rel="alternate"/>
-    <id>urn:ai-security-digest:94a96fdcf5d62cde</id>
-    <published>2026-12-10T09:44:22Z</published>
-    <updated>2026-12-10T09:44:22Z</updated>
-    <content type="html">&lt;p&gt;Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>GitHub says hackers breached 4,300 internal repos in May incident</title>
+    <link href="https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/" rel="alternate"/>
+    <id>urn:ai-security-digest:3eb49802400ec65b</id>
+    <published>2026-12-11T10:58:58Z</published>
+    <updated>2026-12-11T10:58:58Z</updated>
+    <content type="html">&lt;p&gt;In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>Bleeping Computer</title>
     </source>
   </entry>
   <entry>
-    <title>Texas, Maryland confirm cyber incidents as unemployment sites go dark</title>
-    <link href="https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/" rel="alternate"/>
-    <id>urn:ai-security-digest:f956fb7669a3f649</id>
-    <published>2026-12-10T08:01:11Z</published>
-    <updated>2026-12-10T08:01:11Z</updated>
-    <content type="html">&lt;p&gt;The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has open&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>F5 warns of BIG-IP APM, AI security zero-days exploited in attacks</title>
+    <link href="https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/" rel="alternate"/>
+    <id>urn:ai-security-digest:b54d0e4b953a6716</id>
+    <published>2026-12-11T09:34:17Z</published>
+    <updated>2026-12-11T09:34:17Z</updated>
+    <content type="html">&lt;p&gt;F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>Bleeping Computer</title>
     </source>
   </entry>
   <entry>
-    <title>Quoting Claude Model 4</title>
-    <link href="https://simonwillison.net/2026/Dec/10/claude-model-4/" rel="alternate"/>
-    <id>urn:ai-security-digest:636c24a29654ccb3</id>
-    <published>2026-12-10T07:35:15Z</published>
-    <updated>2026-12-10T07:35:15Z</updated>
-    <content type="html">&lt;p&gt;If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should no&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
+    <title>F5のAIセキュリティ製品に脆弱性 - 悪用を確認</title>
+    <link href="https://www.security-next.com/194082" rel="alternate"/>
+    <id>urn:ai-security-digest:d63404ffffee1dc0</id>
+    <published>2026-12-11T09:08:54Z</published>
+    <updated>2026-12-11T09:08:54Z</updated>
+    <content type="html">&lt;p&gt;F5は、同社のAIセキュリティ製品「F5 AI Guardrails」「F5 AI Red Team」の脆弱性に対処した。すでに悪用されていることが判明している。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Security NEXT&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>Security NEXT</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Unpatched critical vulnerabilities in orjson</title>
+    <link href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/" rel="alternate"/>
+    <id>urn:ai-security-digest:fb3cbca66bd377f5</id>
+    <published>2026-12-11T08:30:19Z</published>
+    <updated>2026-12-11T08:30:19Z</updated>
+    <content type="html">&lt;p&gt;Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched versio&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
     <category term="ai_commentary"/>
     <source>
       <title>Simon Willison's Weblog</title>
     </source>
   </entry>
   <entry>
-    <title>Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw</title>
-    <link href="https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html" rel="alternate"/>
-    <id>urn:ai-security-digest:37d2927d0d823757</id>
-    <published>2026-12-10T06:41:22Z</published>
-    <updated>2026-12-10T06:41:22Z</updated>
-    <content type="html">&lt;p&gt;Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>The Hacker News</title>
-    </source>
-  </entry>
-  <entry>
-    <title>F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability</title>
-    <link href="https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html" rel="alternate"/>
-    <id>urn:ai-security-digest:dfc768aefd1c4745</id>
-    <published>2026-12-10T06:25:53Z</published>
-    <updated>2026-12-10T06:25:53Z</updated>
-    <content type="html">&lt;p&gt;Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls</title>
+    <link href="https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html" rel="alternate"/>
+    <id>urn:ai-security-digest:a7d28d7e83f4720f</id>
+    <published>2026-12-11T08:13:21Z</published>
+    <updated>2026-12-11T08:13:21Z</updated>
+    <content type="html">&lt;p&gt;GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product it&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Hacker News</title>

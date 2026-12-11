@@ -1,0 +1,52 @@
+[
+  {
+    "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+    "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-11T10:58:58+00:00",
+    "summary_ja": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-11T09:34:17+00:00",
+    "summary_ja": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "F5のAIセキュリティ製品に脆弱性 - 悪用を確認",
+    "link": "https://www.security-next.com/194082",
+    "source": "Security NEXT",
+    "published": "2026-12-11T09:08:54+00:00",
+    "summary_ja": "F5は、同社のAIセキュリティ製品「F5 AI Guardrails」「F5 AI Red Team」の脆弱性に対処した。すでに悪用されていることが判明している。",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Unpatched critical vulnerabilities in orjson",
+    "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+    "source": "Simon Willison's Weblog",
+    "published": "2026-12-11T08:30:19+00:00",
+    "summary_ja": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched versio",
+    "tags": [
+      "ai_commentary"
+    ]
+  },
+  {
+    "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+    "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+    "source": "The Hacker News",
+    "published": "2026-12-11T08:13:21+00:00",
+    "summary_ja": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product it",
+    "tags": [
+      "news"
+    ]
+  }
+]
