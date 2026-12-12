@@ -3,70 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-11T11:54:16Z</updated>
+  <updated>2026-12-12T12:06:08Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>GitHub says hackers breached 4,300 internal repos in May incident</title>
-    <link href="https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/" rel="alternate"/>
-    <id>urn:ai-security-digest:3eb49802400ec65b</id>
-    <published>2026-12-11T10:58:58Z</published>
-    <updated>2026-12-11T10:58:58Z</updated>
-    <content type="html">&lt;p&gt;In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>Bleeping Computer</title>
-    </source>
-  </entry>
-  <entry>
-    <title>F5 warns of BIG-IP APM, AI security zero-days exploited in attacks</title>
-    <link href="https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/" rel="alternate"/>
-    <id>urn:ai-security-digest:b54d0e4b953a6716</id>
-    <published>2026-12-11T09:34:17Z</published>
-    <updated>2026-12-11T09:34:17Z</updated>
-    <content type="html">&lt;p&gt;F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>Bleeping Computer</title>
-    </source>
-  </entry>
-  <entry>
-    <title>F5のAIセキュリティ製品に脆弱性 - 悪用を確認</title>
-    <link href="https://www.security-next.com/194082" rel="alternate"/>
-    <id>urn:ai-security-digest:d63404ffffee1dc0</id>
-    <published>2026-12-11T09:08:54Z</published>
-    <updated>2026-12-11T09:08:54Z</updated>
-    <content type="html">&lt;p&gt;F5は、同社のAIセキュリティ製品「F5 AI Guardrails」「F5 AI Red Team」の脆弱性に対処した。すでに悪用されていることが判明している。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Security NEXT&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>Security NEXT</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Unpatched critical vulnerabilities in orjson</title>
-    <link href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/" rel="alternate"/>
-    <id>urn:ai-security-digest:fb3cbca66bd377f5</id>
-    <published>2026-12-11T08:30:19Z</published>
-    <updated>2026-12-11T08:30:19Z</updated>
-    <content type="html">&lt;p&gt;Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched versio&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="ai_commentary"/>
-    <source>
-      <title>Simon Willison's Weblog</title>
-    </source>
-  </entry>
-  <entry>
-    <title>GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls</title>
-    <link href="https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html" rel="alternate"/>
-    <id>urn:ai-security-digest:a7d28d7e83f4720f</id>
-    <published>2026-12-11T08:13:21Z</published>
-    <updated>2026-12-11T08:13:21Z</updated>
-    <content type="html">&lt;p&gt;GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product it&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline</title>
+    <link href="https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html" rel="alternate"/>
+    <id>urn:ai-security-digest:4e897eff3b0ce097</id>
+    <published>2026-12-12T10:53:27Z</published>
+    <updated>2026-12-12T10:53:27Z</updated>
+    <content type="html">&lt;p&gt;A breach of HashiCorp&amp;#x27;s HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a &amp;quot;small subset&amp;quot; and said it has told them directly. HCP Terraform is the co&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Hacker News</title>
+    </source>
+  </entry>
+  <entry>
+    <title>NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access</title>
+    <link href="https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html" rel="alternate"/>
+    <id>urn:ai-security-digest:483f937385b5f7fd</id>
+    <published>2026-12-12T10:10:06Z</published>
+    <updated>2026-12-12T10:10:06Z</updated>
+    <content type="html">&lt;p&gt;Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Fr&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Hacker News</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory</title>
+    <link href="https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html" rel="alternate"/>
+    <id>urn:ai-security-digest:1522aea5f2ad1804</id>
+    <published>2026-12-12T09:44:28Z</published>
+    <updated>2026-12-12T09:44:28Z</updated>
+    <content type="html">&lt;p&gt;Attackers suspected of belonging to Russia&amp;#x27;s Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Hacker News</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening</title>
+    <link href="https://arxiv.org/abs/2612.15599" rel="alternate"/>
+    <id>urn:ai-security-digest:d694c57577fcfe2a</id>
+    <published>2026-12-12T05:00:00Z</published>
+    <updated>2026-12-12T05:00:00Z</updated>
+    <content type="html">&lt;p&gt;arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibil&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.AI (Artificial Intelligence)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="research"/>
+    <source>
+      <title>arXiv cs.AI (Artificial Intelligence)</title>
+    </source>
+  </entry>
+  <entry>
+    <title>ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification</title>
+    <link href="https://arxiv.org/abs/2612.15625" rel="alternate"/>
+    <id>urn:ai-security-digest:26e0fb1bc850cab1</id>
+    <published>2026-12-12T05:00:00Z</published>
+    <updated>2026-12-12T05:00:00Z</updated>
+    <content type="html">&lt;p&gt;arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but ma&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.AI (Artificial Intelligence)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="research"/>
+    <source>
+      <title>arXiv cs.AI (Artificial Intelligence)</title>
     </source>
   </entry>
 </feed>

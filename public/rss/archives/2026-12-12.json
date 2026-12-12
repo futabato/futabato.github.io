@@ -1,0 +1,52 @@
+[
+  {
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "source": "The Hacker News",
+    "published": "2026-12-12T10:53:27+00:00",
+    "summary_ja": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the co",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "source": "The Hacker News",
+    "published": "2026-12-12T10:10:06+00:00",
+    "summary_ja": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Fr",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "source": "The Hacker News",
+    "published": "2026-12-12T09:44:28+00:00",
+    "summary_ja": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+    "link": "https://arxiv.org/abs/2612.15599",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "published": "2026-12-12T05:00:00+00:00",
+    "summary_ja": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibil",
+    "tags": [
+      "research"
+    ]
+  },
+  {
+    "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+    "link": "https://arxiv.org/abs/2612.15625",
+    "source": "arXiv cs.AI (Artificial Intelligence)",
+    "published": "2026-12-12T05:00:00+00:00",
+    "summary_ja": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but ma",
+    "tags": [
+      "research"
+    ]
+  }
+]
