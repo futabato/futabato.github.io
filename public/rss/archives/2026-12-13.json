@@ -1,0 +1,52 @@
+[
+  {
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "source": "The Hacker News",
+    "published": "2026-12-13T06:14:43+00:00",
+    "summary_ja": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spea",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-12T15:16:54+00:00",
+    "summary_ja": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distraction",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-12T14:10:19+00:00",
+    "summary_ja": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services appl",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "source": "The Hacker News",
+    "published": "2026-12-12T11:48:35+00:00",
+    "summary_ja": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bit",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "source": "The Hacker News",
+    "published": "2026-12-12T10:53:27+00:00",
+    "summary_ja": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the co",
+    "tags": [
+      "news"
+    ]
+  }
+]

@@ -3,12 +3,60 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-12T12:06:08Z</updated>
+  <updated>2026-12-13T09:53:15Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
+  <entry>
+    <title>China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200</title>
+    <link href="https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html" rel="alternate"/>
+    <id>urn:ai-security-digest:69e168621df9b11b</id>
+    <published>2026-12-13T06:14:43Z</published>
+    <updated>2026-12-13T06:14:43Z</updated>
+    <content type="html">&lt;p&gt;A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spea&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Hacker News</title>
+    </source>
+  </entry>
+  <entry>
+    <title>AI-powered cyberattacks can be disrupted by Tetris, Breakout</title>
+    <link href="https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/" rel="alternate"/>
+    <id>urn:ai-security-digest:ae974a2158d68d12</id>
+    <published>2026-12-12T15:16:54Z</published>
+    <updated>2026-12-12T15:16:54Z</updated>
+    <content type="html">&lt;p&gt;AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distraction&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>Bleeping Computer</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Mobile Apps Are on the Front Line of Financial Cybercrime</title>
+    <link href="https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/" rel="alternate"/>
+    <id>urn:ai-security-digest:15777dabaecf73c1</id>
+    <published>2026-12-12T14:10:19Z</published>
+    <updated>2026-12-12T14:10:19Z</updated>
+    <content type="html">&lt;p&gt;AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services appl&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>Bleeping Computer</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps</title>
+    <link href="https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html" rel="alternate"/>
+    <id>urn:ai-security-digest:33205b2c90ccf9f7</id>
+    <published>2026-12-12T11:48:35Z</published>
+    <updated>2026-12-12T11:48:35Z</updated>
+    <content type="html">&lt;p&gt;A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bit&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Hacker News</title>
+    </source>
+  </entry>
   <entry>
     <title>HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline</title>
     <link href="https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html" rel="alternate"/>
@@ -19,54 +67,6 @@
     <category term="news"/>
     <source>
       <title>The Hacker News</title>
-    </source>
-  </entry>
-  <entry>
-    <title>NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access</title>
-    <link href="https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html" rel="alternate"/>
-    <id>urn:ai-security-digest:483f937385b5f7fd</id>
-    <published>2026-12-12T10:10:06Z</published>
-    <updated>2026-12-12T10:10:06Z</updated>
-    <content type="html">&lt;p&gt;Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Fr&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>The Hacker News</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory</title>
-    <link href="https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html" rel="alternate"/>
-    <id>urn:ai-security-digest:1522aea5f2ad1804</id>
-    <published>2026-12-12T09:44:28Z</published>
-    <updated>2026-12-12T09:44:28Z</updated>
-    <content type="html">&lt;p&gt;Attackers suspected of belonging to Russia&amp;#x27;s Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>The Hacker News</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening</title>
-    <link href="https://arxiv.org/abs/2612.15599" rel="alternate"/>
-    <id>urn:ai-security-digest:d694c57577fcfe2a</id>
-    <published>2026-12-12T05:00:00Z</published>
-    <updated>2026-12-12T05:00:00Z</updated>
-    <content type="html">&lt;p&gt;arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibil&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.AI (Artificial Intelligence)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="research"/>
-    <source>
-      <title>arXiv cs.AI (Artificial Intelligence)</title>
-    </source>
-  </entry>
-  <entry>
-    <title>ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification</title>
-    <link href="https://arxiv.org/abs/2612.15625" rel="alternate"/>
-    <id>urn:ai-security-digest:26e0fb1bc850cab1</id>
-    <published>2026-12-12T05:00:00Z</published>
-    <updated>2026-12-12T05:00:00Z</updated>
-    <content type="html">&lt;p&gt;arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but ma&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.AI (Artificial Intelligence)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="research"/>
-    <source>
-      <title>arXiv cs.AI (Artificial Intelligence)</title>
     </source>
   </entry>
 </feed>
