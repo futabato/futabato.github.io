@@ -3,70 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-14T10:26:09Z</updated>
+  <updated>2026-12-15T16:22:57Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers</title>
-    <link href="https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html" rel="alternate"/>
-    <id>urn:ai-security-digest:891a414a100159e5</id>
-    <published>2026-12-14T10:03:00Z</published>
-    <updated>2026-12-14T10:03:00Z</updated>
-    <content type="html">&lt;p&gt;Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Inte&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Cloud security: Credentials can be rotated, but trust can't</title>
+    <link href="https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/" rel="alternate"/>
+    <id>urn:ai-security-digest:6a8be1d8e01ebc48</id>
+    <published>2026-12-15T15:01:11Z</published>
+    <updated>2026-12-15T15:01:11Z</updated>
+    <content type="html">&lt;p&gt;The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insuff&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>Bleeping Computer</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses</title>
+    <link href="https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html" rel="alternate"/>
+    <id>urn:ai-security-digest:d4fc128c885de35c</id>
+    <published>2026-12-15T14:27:17Z</published>
+    <updated>2026-12-15T14:27:17Z</updated>
+    <content type="html">&lt;p&gt;Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved S&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Hacker News</title>
     </source>
   </entry>
   <entry>
-    <title>Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex</title>
-    <link href="https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html" rel="alternate"/>
-    <id>urn:ai-security-digest:7bb9572f2d6a1cc7</id>
-    <published>2026-12-14T07:57:25Z</published>
-    <updated>2026-12-14T07:57:25Z</updated>
-    <content type="html">&lt;p&gt;Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>AIで脆弱性を探すグループ「0day Rubbish」と探索基盤「Plumb」についてまとめてみた</title>
+    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/15/232507" rel="alternate"/>
+    <id>urn:ai-security-digest:1a9b8c7eab8cef59</id>
+    <published>2026-12-15T14:25:07Z</published>
+    <updated>2026-12-15T14:25:07Z</updated>
+    <content type="html">&lt;p&gt;2026年12月12日、AIで探索したとする脆弱性をPoCつきで週ごとに公開してきたグループ「0day Rubbish」は脆弱性探索のAIエージェント基盤「Plumb」をGitHubで公開しました。ここでは関連する情報をまとめます。 0day Rubbishとは何か GitHubのアカウント「Exploit-Garbage」で活動するグループ。2026年7月1日に公開用のリポジトリを作成し、最初の&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; piyolog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>piyolog</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Ukraine busts call center networks that used deepfakes, dating scams to steal money</title>
+    <link href="https://therecord.media/ukraine-sbu-operation-against-scam-centers" rel="alternate"/>
+    <id>urn:ai-security-digest:05d56bd23e1c1afa</id>
+    <published>2026-12-15T14:05:00Z</published>
+    <updated>2026-12-15T14:05:00Z</updated>
+    <content type="html">&lt;p&gt;Dozens of people were detained in Ukraine in an operation against two networks of fraudulent scam centers, as part of a wider effort that also includes accusations of corruption against public officia&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Record by Recorded Future</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack</title>
+    <link href="https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html" rel="alternate"/>
+    <id>urn:ai-security-digest:0523098e828357b0</id>
+    <published>2026-12-15T12:35:00Z</published>
+    <updated>2026-12-15T12:35:00Z</updated>
+    <content type="html">&lt;p&gt;An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Hacker News</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches</title>
-    <link href="https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html" rel="alternate"/>
-    <id>urn:ai-security-digest:61c2d53483995818</id>
-    <published>2026-12-14T07:48:35Z</published>
-    <updated>2026-12-14T07:48:35Z</updated>
-    <content type="html">&lt;p&gt;Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtua&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>The Hacker News</title>
-    </source>
-  </entry>
-  <entry>
-    <title>What OpenAI Privacy Filter Leaves Behind: Removes identifiers yet leaks identities</title>
-    <link href="https://arxiv.org/abs/2612.17485" rel="alternate"/>
-    <id>urn:ai-security-digest:99cf09d1cf395913</id>
-    <published>2026-12-14T05:00:00Z</published>
-    <updated>2026-12-14T05:00:00Z</updated>
-    <content type="html">&lt;p&gt;arXiv:2612.17485v1 Announce Type: new Abstract: The OpenAI Privacy Filter (OPF) is an open-weight model that detects and redacts per- sonally identifiable information in text. Its model card describes&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.CR (Cryptography and Security)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="research"/>
-    <source>
-      <title>arXiv cs.CR (Cryptography and Security)</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Beyond Cryptographic Vulnerability: The Economic Limits of Quantum Attacks on Bitcoin</title>
-    <link href="https://arxiv.org/abs/2612.17500" rel="alternate"/>
-    <id>urn:ai-security-digest:bfed6432801be4f8</id>
-    <published>2026-12-14T05:00:00Z</published>
-    <updated>2026-12-14T05:00:00Z</updated>
-    <content type="html">&lt;p&gt;arXiv:2612.17500v1 Announce Type: new Abstract: Quantum computers capable of breaking elliptic-curve signatures of Bitcoin are often viewed as a major security threat. However, cryptographic capabilit&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.CR (Cryptography and Security)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="research"/>
-    <source>
-      <title>arXiv cs.CR (Cryptography and Security)</title>
     </source>
   </entry>
 </feed>
