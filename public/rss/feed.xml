@@ -3,70 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-15T16:22:57Z</updated>
+  <updated>2026-12-16T10:03:23Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>Cloud security: Credentials can be rotated, but trust can't</title>
-    <link href="https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/" rel="alternate"/>
-    <id>urn:ai-security-digest:6a8be1d8e01ebc48</id>
-    <published>2026-12-15T15:01:11Z</published>
-    <updated>2026-12-15T15:01:11Z</updated>
-    <content type="html">&lt;p&gt;The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insuff&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Allstate blames service disruptions on AI-driven cyberattacks</title>
+    <link href="https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/" rel="alternate"/>
+    <id>urn:ai-security-digest:d151caade2fef17a</id>
+    <published>2026-12-16T09:34:00Z</published>
+    <updated>2026-12-16T09:34:00Z</updated>
+    <content type="html">&lt;p&gt;Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on &amp;quot;artificial intelligence-driven cyberattacks.&amp;quot; [.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>Bleeping Computer</title>
     </source>
   </entry>
   <entry>
-    <title>Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses</title>
-    <link href="https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html" rel="alternate"/>
-    <id>urn:ai-security-digest:d4fc128c885de35c</id>
-    <published>2026-12-15T14:27:17Z</published>
-    <updated>2026-12-15T14:27:17Z</updated>
-    <content type="html">&lt;p&gt;Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved S&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data</title>
+    <link href="https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html" rel="alternate"/>
+    <id>urn:ai-security-digest:a2a123c48734bd40</id>
+    <published>2026-12-16T07:14:09Z</published>
+    <updated>2026-12-16T07:14:09Z</updated>
+    <content type="html">&lt;p&gt;A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper w&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Hacker News</title>
     </source>
   </entry>
   <entry>
-    <title>AIで脆弱性を探すグループ「0day Rubbish」と探索基盤「Plumb」についてまとめてみた</title>
-    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/15/232507" rel="alternate"/>
-    <id>urn:ai-security-digest:1a9b8c7eab8cef59</id>
-    <published>2026-12-15T14:25:07Z</published>
-    <updated>2026-12-15T14:25:07Z</updated>
-    <content type="html">&lt;p&gt;2026年12月12日、AIで探索したとする脆弱性をPoCつきで週ごとに公開してきたグループ「0day Rubbish」は脆弱性探索のAIエージェント基盤「Plumb」をGitHubで公開しました。ここでは関連する情報をまとめます。 0day Rubbishとは何か GitHubのアカウント「Exploit-Garbage」で活動するグループ。2026年7月1日に公開用のリポジトリを作成し、最初の&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; piyolog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>piyolog</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Ukraine busts call center networks that used deepfakes, dating scams to steal money</title>
-    <link href="https://therecord.media/ukraine-sbu-operation-against-scam-centers" rel="alternate"/>
-    <id>urn:ai-security-digest:05d56bd23e1c1afa</id>
-    <published>2026-12-15T14:05:00Z</published>
-    <updated>2026-12-15T14:05:00Z</updated>
-    <content type="html">&lt;p&gt;Dozens of people were detained in Ukraine in an operation against two networks of fraudulent scam centers, as part of a wider effort that also includes accusations of corruption against public officia&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Hackers target Israeli company with military ties in destructive cyberattack</title>
+    <link href="https://therecord.media/hackers-target-israeli-company-with-military-ties-iran" rel="alternate"/>
+    <id>urn:ai-security-digest:be2c7fd9c62ae12d</id>
+    <published>2026-12-16T07:00:00Z</published>
+    <updated>2026-12-16T07:00:00Z</updated>
+    <content type="html">&lt;p&gt;The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Record by Recorded Future</title>
     </source>
   </entry>
   <entry>
-    <title>Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack</title>
-    <link href="https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html" rel="alternate"/>
-    <id>urn:ai-security-digest:0523098e828357b0</id>
-    <published>2026-12-15T12:35:00Z</published>
-    <updated>2026-12-15T12:35:00Z</updated>
-    <content type="html">&lt;p&gt;An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
+    <title>PreGuard: Pre-LLM Guardrails for Implicit Malicious Detection</title>
+    <link href="https://arxiv.org/abs/2612.23078" rel="alternate"/>
+    <id>urn:ai-security-digest:b34cc6aed1ad3228</id>
+    <published>2026-12-16T05:00:00Z</published>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <content type="html">&lt;p&gt;arXiv:2612.23078v1 Announce Type: new Abstract: Large Language Models (LLMs) have demonstrated remarkable capabilities, yet are vulnerable to generating harmful content, particularly when exposed to i&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.CR (Cryptography and Security)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="research"/>
     <source>
-      <title>The Hacker News</title>
+      <title>arXiv cs.CR (Cryptography and Security)</title>
+    </source>
+  </entry>
+  <entry>
+    <title>SpillScan: Black-Box Detection and Functional Reconstruction of Natural-Language Backdoor Triggers in LLMs</title>
+    <link href="https://arxiv.org/abs/2612.23082" rel="alternate"/>
+    <id>urn:ai-security-digest:31ba6e8cee9c5cd1</id>
+    <published>2026-12-16T05:00:00Z</published>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <content type="html">&lt;p&gt;arXiv:2612.23082v1 Announce Type: new Abstract: Large language models (LLMs) are vulnerable to backdoor attacks that associate hidden triggers with attacker-specified behavior. Existing backdoor scann&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.CR (Cryptography and Security)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="research"/>
+    <source>
+      <title>arXiv cs.CR (Cryptography and Security)</title>
     </source>
   </entry>
 </feed>

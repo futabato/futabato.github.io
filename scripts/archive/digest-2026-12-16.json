@@ -1,52 +1,52 @@
 [
   {
-    "title": "Cloud security: Credentials can be rotated, but trust can't",
-    "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+    "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
     "source": "Bleeping Computer",
-    "published": "2026-12-15T15:01:11+00:00",
-    "summary_ja": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insuff",
+    "published": "2026-12-16T09:34:00+00:00",
+    "summary_ja": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [.",
     "tags": [
       "news"
     ]
   },
   {
-    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-    "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+    "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+    "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
     "source": "The Hacker News",
-    "published": "2026-12-15T14:27:17+00:00",
-    "summary_ja": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved S",
+    "published": "2026-12-16T07:14:09+00:00",
+    "summary_ja": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper w",
     "tags": [
       "news"
     ]
   },
   {
-    "title": "AIで脆弱性を探すグループ「0day Rubbish」と探索基盤「Plumb」についてまとめてみた",
-    "link": "https://piyolog.hatenadiary.jp/entry/2026/12/15/232507",
-    "source": "piyolog",
-    "published": "2026-12-15T14:25:07+00:00",
-    "summary_ja": "2026年12月12日、AIで探索したとする脆弱性をPoCつきで週ごとに公開してきたグループ「0day Rubbish」は脆弱性探索のAIエージェント基盤「Plumb」をGitHubで公開しました。ここでは関連する情報をまとめます。 0day Rubbishとは何か GitHubのアカウント「Exploit-Garbage」で活動するグループ。2026年7月1日に公開用のリポジトリを作成し、最初の",
-    "tags": [
-      "news"
-    ]
-  },
-  {
-    "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
-    "link": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+    "title": "Hackers target Israeli company with military ties in destructive cyberattack",
+    "link": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
     "source": "The Record by Recorded Future",
-    "published": "2026-12-15T14:05:00+00:00",
-    "summary_ja": "Dozens of people were detained in Ukraine in an operation against two networks of fraudulent scam centers, as part of a wider effort that also includes accusations of corruption against public officia",
+    "published": "2026-12-16T07:00:00+00:00",
+    "summary_ja": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak ",
     "tags": [
       "news"
     ]
   },
   {
-    "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-    "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-    "source": "The Hacker News",
-    "published": "2026-12-15T12:35:00+00:00",
-    "summary_ja": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-",
+    "title": "PreGuard: Pre-LLM Guardrails for Implicit Malicious Detection",
+    "link": "https://arxiv.org/abs/2612.23078",
+    "source": "arXiv cs.CR (Cryptography and Security)",
+    "published": "2026-12-16T05:00:00+00:00",
+    "summary_ja": "arXiv:2612.23078v1 Announce Type: new Abstract: Large Language Models (LLMs) have demonstrated remarkable capabilities, yet are vulnerable to generating harmful content, particularly when exposed to i",
     "tags": [
-      "news"
+      "research"
+    ]
+  },
+  {
+    "title": "SpillScan: Black-Box Detection and Functional Reconstruction of Natural-Language Backdoor Triggers in LLMs",
+    "link": "https://arxiv.org/abs/2612.23082",
+    "source": "arXiv cs.CR (Cryptography and Security)",
+    "published": "2026-12-16T05:00:00+00:00",
+    "summary_ja": "arXiv:2612.23082v1 Announce Type: new Abstract: Large language models (LLMs) are vulnerable to backdoor attacks that associate hidden triggers with attacker-specified behavior. Existing backdoor scann",
+    "tags": [
+      "research"
     ]
   }
 ]
