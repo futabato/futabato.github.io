@@ -1,0 +1,52 @@
+[
+  {
+    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-17T01:34:34+00:00",
+    "summary_ja": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerab",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "xkcd 3338: Internet Friends",
+    "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+    "source": "Simon Willison's Weblog",
+    "published": "2026-12-16T22:17:40+00:00",
+    "summary_ja": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history, xkcd, ai, generative-ai, llms",
+    "tags": [
+      "ai_commentary"
+    ]
+  },
+  {
+    "title": "Hostelworld data breach exposes guest bookings, contact details",
+    "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-16T21:37:40+00:00",
+    "summary_ja": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Warner plans AI focus as Senate Intel Committee chair",
+    "link": "https://therecord.media/warner-senate-intelligence-ai",
+    "source": "The Record by Recorded Future",
+    "published": "2026-12-16T21:00:00+00:00",
+    "summary_ja": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. nationa",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+    "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+    "source": "The Record by Recorded Future",
+    "published": "2026-12-16T20:52:00+00:00",
+    "summary_ja": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
+    "tags": [
+      "news"
+    ]
+  }
+]

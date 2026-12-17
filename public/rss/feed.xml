@@ -3,70 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-16T10:03:23Z</updated>
+  <updated>2026-12-17T02:59:02Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>Allstate blames service disruptions on AI-driven cyberattacks</title>
-    <link href="https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/" rel="alternate"/>
-    <id>urn:ai-security-digest:d151caade2fef17a</id>
-    <published>2026-12-16T09:34:00Z</published>
-    <updated>2026-12-16T09:34:00Z</updated>
-    <content type="html">&lt;p&gt;Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on &amp;quot;artificial intelligence-driven cyberattacks.&amp;quot; [.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>US Justice Department confirms cyberattack amid AI hacking wave</title>
+    <link href="https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/" rel="alternate"/>
+    <id>urn:ai-security-digest:9fa8a75a384ef94d</id>
+    <published>2026-12-17T01:34:34Z</published>
+    <updated>2026-12-17T01:34:34Z</updated>
+    <content type="html">&lt;p&gt;The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerab&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>Bleeping Computer</title>
     </source>
   </entry>
   <entry>
-    <title>New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data</title>
-    <link href="https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html" rel="alternate"/>
-    <id>urn:ai-security-digest:a2a123c48734bd40</id>
-    <published>2026-12-16T07:14:09Z</published>
-    <updated>2026-12-16T07:14:09Z</updated>
-    <content type="html">&lt;p&gt;A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper w&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
+    <title>xkcd 3338: Internet Friends</title>
+    <link href="https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/" rel="alternate"/>
+    <id>urn:ai-security-digest:97b54fc9f57a3373</id>
+    <published>2026-12-16T22:17:40Z</published>
+    <updated>2026-12-16T22:17:40Z</updated>
+    <content type="html">&lt;p&gt;xkcd 3338: Internet Friends Today&amp;#x27;s xkcd is beautiful, and worth spending some time with (it&amp;#x27;s a long one). Via Lobste.rs Tags: internet-history, xkcd, ai, generative-ai, llms&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="ai_commentary"/>
     <source>
-      <title>The Hacker News</title>
+      <title>Simon Willison's Weblog</title>
     </source>
   </entry>
   <entry>
-    <title>Hackers target Israeli company with military ties in destructive cyberattack</title>
-    <link href="https://therecord.media/hackers-target-israeli-company-with-military-ties-iran" rel="alternate"/>
-    <id>urn:ai-security-digest:be2c7fd9c62ae12d</id>
-    <published>2026-12-16T07:00:00Z</published>
-    <updated>2026-12-16T07:00:00Z</updated>
-    <content type="html">&lt;p&gt;The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Hostelworld data breach exposes guest bookings, contact details</title>
+    <link href="https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/" rel="alternate"/>
+    <id>urn:ai-security-digest:1e64354fdf3d7ace</id>
+    <published>2026-12-16T21:37:40Z</published>
+    <updated>2026-12-16T21:37:40Z</updated>
+    <content type="html">&lt;p&gt;Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>Bleeping Computer</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Warner plans AI focus as Senate Intel Committee chair</title>
+    <link href="https://therecord.media/warner-senate-intelligence-ai" rel="alternate"/>
+    <id>urn:ai-security-digest:cd71043d72901332</id>
+    <published>2026-12-16T21:00:00Z</published>
+    <updated>2026-12-16T21:00:00Z</updated>
+    <content type="html">&lt;p&gt;The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. nationa&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Record by Recorded Future</title>
     </source>
   </entry>
   <entry>
-    <title>PreGuard: Pre-LLM Guardrails for Implicit Malicious Detection</title>
-    <link href="https://arxiv.org/abs/2612.23078" rel="alternate"/>
-    <id>urn:ai-security-digest:b34cc6aed1ad3228</id>
-    <published>2026-12-16T05:00:00Z</published>
-    <updated>2026-12-16T05:00:00Z</updated>
-    <content type="html">&lt;p&gt;arXiv:2612.23078v1 Announce Type: new Abstract: Large Language Models (LLMs) have demonstrated remarkable capabilities, yet are vulnerable to generating harmful content, particularly when exposed to i&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.CR (Cryptography and Security)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="research"/>
+    <title>CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug</title>
+    <link href="https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS" rel="alternate"/>
+    <id>urn:ai-security-digest:688d050c9b7d7e9c</id>
+    <published>2026-12-16T20:52:00Z</published>
+    <updated>2026-12-16T20:52:00Z</updated>
+    <content type="html">&lt;p&gt;Cybersecurity researchers said they&amp;#x27;ve found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
     <source>
-      <title>arXiv cs.CR (Cryptography and Security)</title>
-    </source>
-  </entry>
-  <entry>
-    <title>SpillScan: Black-Box Detection and Functional Reconstruction of Natural-Language Backdoor Triggers in LLMs</title>
-    <link href="https://arxiv.org/abs/2612.23082" rel="alternate"/>
-    <id>urn:ai-security-digest:31ba6e8cee9c5cd1</id>
-    <published>2026-12-16T05:00:00Z</published>
-    <updated>2026-12-16T05:00:00Z</updated>
-    <content type="html">&lt;p&gt;arXiv:2612.23082v1 Announce Type: new Abstract: Large language models (LLMs) are vulnerable to backdoor attacks that associate hidden triggers with attacker-specified behavior. Existing backdoor scann&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; arXiv cs.CR (Cryptography and Security)&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;research&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="research"/>
-    <source>
-      <title>arXiv cs.CR (Cryptography and Security)</title>
+      <title>The Record by Recorded Future</title>
     </source>
   </entry>
 </feed>
