@@ -3,70 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-17T02:59:02Z</updated>
+  <updated>2026-12-18T01:55:15Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>US Justice Department confirms cyberattack amid AI hacking wave</title>
-    <link href="https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/" rel="alternate"/>
-    <id>urn:ai-security-digest:9fa8a75a384ef94d</id>
-    <published>2026-12-17T01:34:34Z</published>
-    <updated>2026-12-17T01:34:34Z</updated>
-    <content type="html">&lt;p&gt;The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerab&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>Bleeping Computer</title>
-    </source>
-  </entry>
-  <entry>
-    <title>xkcd 3338: Internet Friends</title>
-    <link href="https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/" rel="alternate"/>
-    <id>urn:ai-security-digest:97b54fc9f57a3373</id>
-    <published>2026-12-16T22:17:40Z</published>
-    <updated>2026-12-16T22:17:40Z</updated>
-    <content type="html">&lt;p&gt;xkcd 3338: Internet Friends Today&amp;#x27;s xkcd is beautiful, and worth spending some time with (it&amp;#x27;s a long one). Via Lobste.rs Tags: internet-history, xkcd, ai, generative-ai, llms&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Quoting Gilad Edelman</title>
+    <link href="https://simonwillison.net/2026/Dec/18/gilad-edelman/" rel="alternate"/>
+    <id>urn:ai-security-digest:ac56995a57c51b97</id>
+    <published>2026-12-18T00:27:27Z</published>
+    <updated>2026-12-18T00:27:27Z</updated>
+    <content type="html">&lt;p&gt;The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, unti&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
     <category term="ai_commentary"/>
     <source>
       <title>Simon Willison's Weblog</title>
     </source>
   </entry>
   <entry>
-    <title>Hostelworld data breach exposes guest bookings, contact details</title>
-    <link href="https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/" rel="alternate"/>
-    <id>urn:ai-security-digest:1e64354fdf3d7ace</id>
-    <published>2026-12-16T21:37:40Z</published>
-    <updated>2026-12-16T21:37:40Z</updated>
-    <content type="html">&lt;p&gt;Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>12月に修正されたPHPの脆弱性についてまとめてみた</title>
+    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/18/073854" rel="alternate"/>
+    <id>urn:ai-security-digest:7740a29e954e7ebc</id>
+    <published>2026-12-17T22:38:54Z</published>
+    <updated>2026-12-17T22:38:54Z</updated>
+    <content type="html">&lt;p&gt;2026年12月17日、PHPを開発するThe PHP Groupは5系統のセキュリティリリース(PHP 8.6.1、8.5.14、8.4.29、8.3.38、8.2.37)を公開し、複数の脆弱性を修正しました。ここでは関連する情報をまとめます。 どんな脆弱性が修正されたの? The PHP Groupは12月16日、17日14時から14時30分(協定世界時、日本時間23時から23時30分)に定例&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; piyolog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>piyolog</title>
+    </source>
+  </entry>
+  <entry>
+    <title>UK mountains in the Grand Canyon</title>
+    <link href="https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/" rel="alternate"/>
+    <id>urn:ai-security-digest:73d42aebec9febe0</id>
+    <published>2026-12-17T22:32:19Z</published>
+    <updated>2026-12-17T22:32:19Z</updated>
+    <content type="html">&lt;p&gt;Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wal&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="ai_commentary"/>
+    <source>
+      <title>Simon Willison's Weblog</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say</title>
+    <link href="https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat" rel="alternate"/>
+    <id>urn:ai-security-digest:f8a04d2fdf955753</id>
+    <published>2026-12-17T19:33:00Z</published>
+    <updated>2026-12-17T19:33:00Z</updated>
+    <content type="html">&lt;p&gt;The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and test&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Record by Recorded Future</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Redis suffers security breach exposing customer database backups</title>
+    <link href="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/" rel="alternate"/>
+    <id>urn:ai-security-digest:e4ecb6da9d95a112</id>
+    <published>2026-12-17T19:24:00Z</published>
+    <updated>2026-12-17T19:24:00Z</updated>
+    <content type="html">&lt;p&gt;Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>Bleeping Computer</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Warner plans AI focus as Senate Intel Committee chair</title>
-    <link href="https://therecord.media/warner-senate-intelligence-ai" rel="alternate"/>
-    <id>urn:ai-security-digest:cd71043d72901332</id>
-    <published>2026-12-16T21:00:00Z</published>
-    <updated>2026-12-16T21:00:00Z</updated>
-    <content type="html">&lt;p&gt;The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. nationa&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>The Record by Recorded Future</title>
-    </source>
-  </entry>
-  <entry>
-    <title>CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug</title>
-    <link href="https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS" rel="alternate"/>
-    <id>urn:ai-security-digest:688d050c9b7d7e9c</id>
-    <published>2026-12-16T20:52:00Z</published>
-    <updated>2026-12-16T20:52:00Z</updated>
-    <content type="html">&lt;p&gt;Cybersecurity researchers said they&amp;#x27;ve found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>The Record by Recorded Future</title>
     </source>
   </entry>
 </feed>

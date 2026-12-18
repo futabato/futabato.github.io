@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Quoting Gilad Edelman",
+    "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+    "source": "Simon Willison's Weblog",
+    "published": "2026-12-18T00:27:27+00:00",
+    "summary_ja": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, unti",
+    "tags": [
+      "ai_commentary"
+    ]
+  },
+  {
+    "title": "12月に修正されたPHPの脆弱性についてまとめてみた",
+    "link": "https://piyolog.hatenadiary.jp/entry/2026/12/18/073854",
+    "source": "piyolog",
+    "published": "2026-12-17T22:38:54+00:00",
+    "summary_ja": "2026年12月17日、PHPを開発するThe PHP Groupは5系統のセキュリティリリース(PHP 8.6.1、8.5.14、8.4.29、8.3.38、8.2.37)を公開し、複数の脆弱性を修正しました。ここでは関連する情報をまとめます。 どんな脆弱性が修正されたの? The PHP Groupは12月16日、17日14時から14時30分(協定世界時、日本時間23時から23時30分)に定例",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "UK mountains in the Grand Canyon",
+    "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+    "source": "Simon Willison's Weblog",
+    "published": "2026-12-17T22:32:19+00:00",
+    "summary_ja": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wal",
+    "tags": [
+      "ai_commentary"
+    ]
+  },
+  {
+    "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+    "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+    "source": "The Record by Recorded Future",
+    "published": "2026-12-17T19:33:00+00:00",
+    "summary_ja": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and test",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Redis suffers security breach exposing customer database backups",
+    "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-17T19:24:00+00:00",
+    "summary_ja": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+    "tags": [
+      "news"
+    ]
+  }
+]
