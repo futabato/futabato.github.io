@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-18T19:54:51+00:00",
+    "summary_ja": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+    "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "source": "The Record by Recorded Future",
+    "published": "2026-12-18T15:22:00+00:00",
+    "summary_ja": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server ",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+    "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+    "source": "The Record by Recorded Future",
+    "published": "2026-12-18T15:21:00+00:00",
+    "summary_ja": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+    "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-18T15:00:10+00:00",
+    "summary_ja": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automa",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+    "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+    "source": "The Record by Recorded Future",
+    "published": "2026-12-18T14:20:00+00:00",
+    "summary_ja": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that s",
+    "tags": [
+      "news"
+    ]
+  }
+]

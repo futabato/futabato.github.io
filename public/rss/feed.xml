@@ -3,70 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-18T01:55:15Z</updated>
+  <updated>2026-12-19T01:52:25Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>Quoting Gilad Edelman</title>
-    <link href="https://simonwillison.net/2026/Dec/18/gilad-edelman/" rel="alternate"/>
-    <id>urn:ai-security-digest:ac56995a57c51b97</id>
-    <published>2026-12-18T00:27:27Z</published>
-    <updated>2026-12-18T00:27:27Z</updated>
-    <content type="html">&lt;p&gt;The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, unti&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="ai_commentary"/>
-    <source>
-      <title>Simon Willison's Weblog</title>
-    </source>
-  </entry>
-  <entry>
-    <title>12月に修正されたPHPの脆弱性についてまとめてみた</title>
-    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/18/073854" rel="alternate"/>
-    <id>urn:ai-security-digest:7740a29e954e7ebc</id>
-    <published>2026-12-17T22:38:54Z</published>
-    <updated>2026-12-17T22:38:54Z</updated>
-    <content type="html">&lt;p&gt;2026年12月17日、PHPを開発するThe PHP Groupは5系統のセキュリティリリース(PHP 8.6.1、8.5.14、8.4.29、8.3.38、8.2.37)を公開し、複数の脆弱性を修正しました。ここでは関連する情報をまとめます。 どんな脆弱性が修正されたの? The PHP Groupは12月16日、17日14時から14時30分(協定世界時、日本時間23時から23時30分)に定例&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; piyolog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Side-channel attack could leak 1Password vault data to any site</title>
+    <link href="https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/" rel="alternate"/>
+    <id>urn:ai-security-digest:534a0c47b29588de</id>
+    <published>2026-12-18T19:54:51Z</published>
+    <updated>2026-12-18T19:54:51Z</updated>
+    <content type="html">&lt;p&gt;A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users&amp;#x27; names, and credit card data to any website users visit with their password vault is&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
-      <title>piyolog</title>
+      <title>Bleeping Computer</title>
     </source>
   </entry>
   <entry>
-    <title>UK mountains in the Grand Canyon</title>
-    <link href="https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/" rel="alternate"/>
-    <id>urn:ai-security-digest:73d42aebec9febe0</id>
-    <published>2026-12-17T22:32:19Z</published>
-    <updated>2026-12-17T22:32:19Z</updated>
-    <content type="html">&lt;p&gt;Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wal&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="ai_commentary"/>
-    <source>
-      <title>Simon Willison's Weblog</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say</title>
-    <link href="https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat" rel="alternate"/>
-    <id>urn:ai-security-digest:f8a04d2fdf955753</id>
-    <published>2026-12-17T19:33:00Z</published>
-    <updated>2026-12-17T19:33:00Z</updated>
-    <content type="html">&lt;p&gt;The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and test&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>British tax agency was hacked and never told 8.5 million people their data was stolen</title>
+    <link href="https://therecord.media/british-tax-agency-hacked-and-never-told-victims" rel="alternate"/>
+    <id>urn:ai-security-digest:dac1308081e24a48</id>
+    <published>2026-12-18T15:22:00Z</published>
+    <updated>2026-12-18T15:22:00Z</updated>
+    <content type="html">&lt;p&gt;The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Record by Recorded Future</title>
     </source>
   </entry>
   <entry>
-    <title>Redis suffers security breach exposing customer database backups</title>
-    <link href="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/" rel="alternate"/>
-    <id>urn:ai-security-digest:e4ecb6da9d95a112</id>
-    <published>2026-12-17T19:24:00Z</published>
-    <updated>2026-12-17T19:24:00Z</updated>
-    <content type="html">&lt;p&gt;Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Polish energy giants report cyberattacks, warn of service disruptions, possible data theft</title>
+    <link href="https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions" rel="alternate"/>
+    <id>urn:ai-security-digest:3445e4b24e1fa33c</id>
+    <published>2026-12-18T15:21:00Z</published>
+    <updated>2026-12-18T15:21:00Z</updated>
+    <content type="html">&lt;p&gt;Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Record by Recorded Future</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Chatbots Are Your Frontline and Your Biggest Risk</title>
+    <link href="https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/" rel="alternate"/>
+    <id>urn:ai-security-digest:7ee42d518a191b45</id>
+    <published>2026-12-18T15:00:10Z</published>
+    <updated>2026-12-18T15:00:10Z</updated>
+    <content type="html">&lt;p&gt;AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automa&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>Bleeping Computer</title>
+    </source>
+  </entry>
+  <entry>
+    <title>FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks</title>
+    <link href="https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front" rel="alternate"/>
+    <id>urn:ai-security-digest:861696429a23a613</id>
+    <published>2026-12-18T14:20:00Z</published>
+    <updated>2026-12-18T14:20:00Z</updated>
+    <content type="html">&lt;p&gt;In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that s&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Record by Recorded Future</title>
     </source>
   </entry>
 </feed>
