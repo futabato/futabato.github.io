@@ -3,70 +3,58 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-19T01:52:25Z</updated>
+  <updated>2026-12-20T01:39:38Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>Side-channel attack could leak 1Password vault data to any site</title>
-    <link href="https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/" rel="alternate"/>
-    <id>urn:ai-security-digest:534a0c47b29588de</id>
-    <published>2026-12-18T19:54:51Z</published>
-    <updated>2026-12-18T19:54:51Z</updated>
-    <content type="html">&lt;p&gt;A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users&amp;#x27; names, and credit card data to any website users visit with their password vault is&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Quoting Maciej Cegłowski</title>
+    <link href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/" rel="alternate"/>
+    <id>urn:ai-security-digest:c67c8d9b0a496c7d</id>
+    <published>2026-12-19T21:53:24Z</published>
+    <updated>2026-12-19T21:53:24Z</updated>
+    <content type="html">&lt;p&gt;There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="ai_commentary"/>
+    <source>
+      <title>Simon Willison's Weblog</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</title>
+    <link href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/" rel="alternate"/>
+    <id>urn:ai-security-digest:69409391dcca332b</id>
+    <published>2026-12-19T15:26:32Z</published>
+    <updated>2026-12-19T15:26:32Z</updated>
+    <content type="html">&lt;p&gt;Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI&amp;#x27;s Cod&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>Bleeping Computer</title>
     </source>
   </entry>
   <entry>
-    <title>British tax agency was hacked and never told 8.5 million people their data was stolen</title>
-    <link href="https://therecord.media/british-tax-agency-hacked-and-never-told-victims" rel="alternate"/>
-    <id>urn:ai-security-digest:dac1308081e24a48</id>
-    <published>2026-12-18T15:22:00Z</published>
-    <updated>2026-12-18T15:22:00Z</updated>
-    <content type="html">&lt;p&gt;The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers</title>
+    <link href="https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html" rel="alternate"/>
+    <id>urn:ai-security-digest:712f9ddd456c9f3f</id>
+    <published>2026-12-19T06:49:06Z</published>
+    <updated>2026-12-19T06:49:06Z</updated>
+    <content type="html">&lt;p&gt;The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
-      <title>The Record by Recorded Future</title>
+      <title>The Hacker News</title>
     </source>
   </entry>
   <entry>
-    <title>Polish energy giants report cyberattacks, warn of service disruptions, possible data theft</title>
-    <link href="https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions" rel="alternate"/>
-    <id>urn:ai-security-digest:3445e4b24e1fa33c</id>
-    <published>2026-12-18T15:21:00Z</published>
-    <updated>2026-12-18T15:21:00Z</updated>
-    <content type="html">&lt;p&gt;Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>BANDAI SPIRITSの委託先が不正アクセス被害、最大4万1,807人の情報漏えい</title>
+    <link href="https://cybersecurity-jp.com/news/121090" rel="alternate"/>
+    <id>urn:ai-security-digest:ca9bb88f16523387</id>
+    <published>2026-12-19T03:56:57Z</published>
+    <updated>2026-12-19T03:56:57Z</updated>
+    <content type="html">&lt;p&gt;BANDAI SPIRITSは12月17日、通販サイト「プレミアムバンダイ」のイベント会場受取機能で使う委託先のイベント管理サービスで、第三者による会員情報の取得が確認されたと発表した。漏えいした可能性のある人数は最大4 […]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; サイバーセキュリティ.com&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
-      <title>The Record by Recorded Future</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Chatbots Are Your Frontline and Your Biggest Risk</title>
-    <link href="https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/" rel="alternate"/>
-    <id>urn:ai-security-digest:7ee42d518a191b45</id>
-    <published>2026-12-18T15:00:10Z</published>
-    <updated>2026-12-18T15:00:10Z</updated>
-    <content type="html">&lt;p&gt;AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automa&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>Bleeping Computer</title>
-    </source>
-  </entry>
-  <entry>
-    <title>FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks</title>
-    <link href="https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front" rel="alternate"/>
-    <id>urn:ai-security-digest:861696429a23a613</id>
-    <published>2026-12-18T14:20:00Z</published>
-    <updated>2026-12-18T14:20:00Z</updated>
-    <content type="html">&lt;p&gt;In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that s&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>The Record by Recorded Future</title>
+      <title>サイバーセキュリティ.com</title>
     </source>
   </entry>
 </feed>

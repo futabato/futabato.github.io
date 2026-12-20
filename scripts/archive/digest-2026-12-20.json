@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Quoting Maciej Cegłowski",
+    "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+    "source": "Simon Willison's Weblog",
+    "published": "2026-12-19T21:53:24+00:00",
+    "summary_ja": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was ",
+    "tags": [
+      "ai_commentary"
+    ]
+  },
+  {
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-19T15:26:32+00:00",
+    "summary_ja": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Cod",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "source": "The Hacker News",
+    "published": "2026-12-19T06:49:06+00:00",
+    "summary_ja": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "BANDAI SPIRITSの委託先が不正アクセス被害、最大4万1,807人の情報漏えい",
+    "link": "https://cybersecurity-jp.com/news/121090",
+    "source": "サイバーセキュリティ.com",
+    "published": "2026-12-19T03:56:57+00:00",
+    "summary_ja": "BANDAI SPIRITSは12月17日、通販サイト「プレミアムバンダイ」のイベント会場受取機能で使う委託先のイベント管理サービスで、第三者による会員情報の取得が確認されたと発表した。漏えいした可能性のある人数は最大4 […]",
+    "tags": [
+      "news"
+    ]
+  }
+]
