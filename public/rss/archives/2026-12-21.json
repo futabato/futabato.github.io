@@ -1,0 +1,12 @@
+[
+  {
+    "title": "SonicWallのメール対策製品に脆弱性 - 判定結果改ざんのおそれ",
+    "link": "https://www.security-next.com/194376",
+    "source": "Security NEXT",
+    "published": "2026-12-21T00:32:57+00:00",
+    "summary_ja": "メールセキュリティ製品「SonicWall Email Security」に、検体の判定結果を改ざんしたり、機密情報を取得できる脆弱性が明らかとなった。",
+    "tags": [
+      "news"
+    ]
+  }
+]
