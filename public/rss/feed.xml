@@ -3,22 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-21T01:47:57Z</updated>
+  <updated>2026-12-22T03:40:08Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>SonicWallのメール対策製品に脆弱性 - 判定結果改ざんのおそれ</title>
-    <link href="https://www.security-next.com/194376" rel="alternate"/>
-    <id>urn:ai-security-digest:817dcd8dcc863518</id>
-    <published>2026-12-21T00:32:57Z</published>
-    <updated>2026-12-21T00:32:57Z</updated>
-    <content type="html">&lt;p&gt;メールセキュリティ製品「SonicWall Email Security」に、検体の判定結果を改ざんしたり、機密情報を取得できる脆弱性が明らかとなった。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Security NEXT&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks</title>
+    <link href="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html" rel="alternate"/>
+    <id>urn:ai-security-digest:1275d9a358d9f7db</id>
+    <published>2026-12-22T02:39:40Z</published>
+    <updated>2026-12-22T02:39:40Z</updated>
+    <content type="html">&lt;p&gt;Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS s&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
-      <title>Security NEXT</title>
+      <title>The Hacker News</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Quoting Artificial Analysis</title>
+    <link href="https://simonwillison.net/2026/Dec/21/artificial-analysis/" rel="alternate"/>
+    <id>urn:ai-security-digest:77021dadb6f519a8</id>
+    <published>2026-12-21T23:59:32Z</published>
+    <updated>2026-12-21T23:59:32Z</updated>
+    <content type="html">&lt;p&gt;Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="ai_commentary"/>
+    <source>
+      <title>Simon Willison's Weblog</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
+    <link href="https://simonwillison.net/2026/Dec/21/claude-5-6/" rel="alternate"/>
+    <id>urn:ai-security-digest:c4be88a329f7690a</id>
+    <published>2026-12-21T23:47:39Z</published>
+    <updated>2026-12-21T23:47:39Z</updated>
+    <content type="html">&lt;p&gt;Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrade&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="ai_commentary"/>
+    <source>
+      <title>Simon Willison's Weblog</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</title>
+    <link href="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/" rel="alternate"/>
+    <id>urn:ai-security-digest:b5adacb2321c57a3</id>
+    <published>2026-12-21T23:05:56Z</published>
+    <updated>2026-12-21T23:05:56Z</updated>
+    <content type="html">&lt;p&gt;The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Krebs on Security&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>Krebs on Security</title>
+    </source>
+  </entry>
+  <entry>
+    <title>US unseals indictment of two alleged members of ShinyHunters cybercrime group</title>
+    <link href="https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed" rel="alternate"/>
+    <id>urn:ai-security-digest:a50a43c79d4c620b</id>
+    <published>2026-12-21T21:20:00Z</published>
+    <updated>2026-12-21T21:20:00Z</updated>
+    <content type="html">&lt;p&gt;Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Record by Recorded Future</title>
     </source>
   </entry>
 </feed>
