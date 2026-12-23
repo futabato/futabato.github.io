@@ -3,70 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-22T03:40:08Z</updated>
+  <updated>2026-12-23T03:02:55Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks</title>
-    <link href="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html" rel="alternate"/>
-    <id>urn:ai-security-digest:1275d9a358d9f7db</id>
-    <published>2026-12-22T02:39:40Z</published>
-    <updated>2026-12-22T02:39:40Z</updated>
-    <content type="html">&lt;p&gt;Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS s&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
+    <title>Weekly Report: ServiceNow AI Platformに複数の脆弱性</title>
+    <link href="https://www.jpcert.or.jp/wr/2026/wr261223.html#3" rel="alternate"/>
+    <id>urn:ai-security-digest:62626cf8a26d35a0</id>
+    <published>2026-12-23T00:10:00Z</published>
+    <updated>2026-12-23T00:10:00Z</updated>
+    <content type="html">&lt;p&gt;ServiceNow AI Platformに複数の脆弱性&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; JPCERT/CC&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;policy&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="policy"/>
     <source>
-      <title>The Hacker News</title>
+      <title>JPCERT/CC</title>
     </source>
   </entry>
   <entry>
-    <title>Quoting Artificial Analysis</title>
-    <link href="https://simonwillison.net/2026/Dec/21/artificial-analysis/" rel="alternate"/>
-    <id>urn:ai-security-digest:77021dadb6f519a8</id>
-    <published>2026-12-21T23:59:32Z</published>
-    <updated>2026-12-21T23:59:32Z</updated>
-    <content type="html">&lt;p&gt;Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Weekly Report: WordPress用プラグインMeta Box AIOなどに不適切な権限管理の脆弱性</title>
+    <link href="https://www.jpcert.or.jp/wr/2026/wr261223.html#4" rel="alternate"/>
+    <id>urn:ai-security-digest:43c672cb1892b91a</id>
+    <published>2026-12-23T00:10:00Z</published>
+    <updated>2026-12-23T00:10:00Z</updated>
+    <content type="html">&lt;p&gt;WordPress用プラグインMeta Box AIOなどに不適切な権限管理の脆弱性&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; JPCERT/CC&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;policy&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="policy"/>
+    <source>
+      <title>JPCERT/CC</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Weekly Report: Barracuda Email Security Gatewayに重要な機能に対する認証の欠如の脆弱性</title>
+    <link href="https://www.jpcert.or.jp/wr/2026/wr261223.html#8" rel="alternate"/>
+    <id>urn:ai-security-digest:2771473738876818</id>
+    <published>2026-12-23T00:10:00Z</published>
+    <updated>2026-12-23T00:10:00Z</updated>
+    <content type="html">&lt;p&gt;Barracuda Email Security Gatewayに重要な機能に対する認証の欠如の脆弱性&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; JPCERT/CC&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;policy&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="policy"/>
+    <source>
+      <title>JPCERT/CC</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Weekly Report: JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開</title>
+    <link href="https://www.jpcert.or.jp/wr/2026/wr261223.html#23" rel="alternate"/>
+    <id>urn:ai-security-digest:535b3d00682da981</id>
+    <published>2026-12-23T00:10:00Z</published>
+    <updated>2026-12-23T00:10:00Z</updated>
+    <content type="html">&lt;p&gt;JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; JPCERT/CC&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;policy&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="policy"/>
+    <source>
+      <title>JPCERT/CC</title>
+    </source>
+  </entry>
+  <entry>
+    <title>datasette-export-database 0.3a3</title>
+    <link href="https://simonwillison.net/2026/Dec/22/datasette-export-database/" rel="alternate"/>
+    <id>urn:ai-security-digest:eb850db32ab8532e</id>
+    <published>2026-12-22T23:57:20Z</published>
+    <updated>2026-12-22T23:57:20Z</updated>
+    <content type="html">&lt;p&gt;Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
     <category term="ai_commentary"/>
     <source>
       <title>Simon Willison's Weblog</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
-    <link href="https://simonwillison.net/2026/Dec/21/claude-5-6/" rel="alternate"/>
-    <id>urn:ai-security-digest:c4be88a329f7690a</id>
-    <published>2026-12-21T23:47:39Z</published>
-    <updated>2026-12-21T23:47:39Z</updated>
-    <content type="html">&lt;p&gt;Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrade&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="ai_commentary"/>
-    <source>
-      <title>Simon Willison's Weblog</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</title>
-    <link href="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/" rel="alternate"/>
-    <id>urn:ai-security-digest:b5adacb2321c57a3</id>
-    <published>2026-12-21T23:05:56Z</published>
-    <updated>2026-12-21T23:05:56Z</updated>
-    <content type="html">&lt;p&gt;The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Krebs on Security&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>Krebs on Security</title>
-    </source>
-  </entry>
-  <entry>
-    <title>US unseals indictment of two alleged members of ShinyHunters cybercrime group</title>
-    <link href="https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed" rel="alternate"/>
-    <id>urn:ai-security-digest:a50a43c79d4c620b</id>
-    <published>2026-12-21T21:20:00Z</published>
-    <updated>2026-12-21T21:20:00Z</updated>
-    <content type="html">&lt;p&gt;Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>The Record by Recorded Future</title>
     </source>
   </entry>
 </feed>
