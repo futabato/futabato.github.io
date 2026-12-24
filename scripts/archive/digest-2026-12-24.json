@@ -1,0 +1,52 @@
+[
+  {
+    "title": "セキュリティ企業や関連組織が公表した2027年の脅威予測についてまとめてみた",
+    "link": "https://piyolog.hatenadiary.jp/entry/2026/12/24/074222",
+    "source": "piyolog",
+    "published": "2026-12-23T22:42:22+00:00",
+    "summary_ja": "2026年10月以降、セキュリティ企業や保険会社、各国の公的機関が2027年を見通す脅威予測を相次いで公表しています。ここでは関連する情報をまとめます。 予測を公表した企業と機関 集計対象は企業35社、保険会社2社、保険分野の分析企業1社、団体1、公的機関4の計43者。期間と根拠は発信元ごとに異なり、自社の観測データを示すものもあれば担当者の見解にとどまるものもある。公的機関には2027年単年でな",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+    "source": "Microsoft Security Blog",
+    "published": "2026-12-23T22:22:29+00:00",
+    "summary_ja": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Be",
+    "tags": [
+      "vendor"
+    ]
+  },
+  {
+    "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+    "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+    "source": "The Record by Recorded Future",
+    "published": "2026-12-23T21:25:00+00:00",
+    "summary_ja": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the laws",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+    "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+    "source": "The Hacker News",
+    "published": "2026-12-23T19:36:16+00:00",
+    "summary_ja": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was laun",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "W3C resets all account passwords after hackers breach its systems",
+    "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-23T18:33:14+00:00",
+    "summary_ja": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+    "tags": [
+      "news"
+    ]
+  }
+]
