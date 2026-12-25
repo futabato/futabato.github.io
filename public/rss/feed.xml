@@ -3,67 +3,67 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-24T02:59:59Z</updated>
+  <updated>2026-12-25T02:53:01Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>セキュリティ企業や関連組織が公表した2027年の脅威予測についてまとめてみた</title>
-    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/24/074222" rel="alternate"/>
-    <id>urn:ai-security-digest:ad5113bd6327df3d</id>
-    <published>2026-12-23T22:42:22Z</published>
-    <updated>2026-12-23T22:42:22Z</updated>
-    <content type="html">&lt;p&gt;2026年10月以降、セキュリティ企業や保険会社、各国の公的機関が2027年を見通す脅威予測を相次いで公表しています。ここでは関連する情報をまとめます。 予測を公表した企業と機関 集計対象は企業35社、保険会社2社、保険分野の分析企業1社、団体1、公的機関4の計43者。期間と根拠は発信元ごとに異なり、自社の観測データを示すものもあれば担当者の見解にとどまるものもある。公的機関には2027年単年でな&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; piyolog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Singapore healthcare data breach impacts 1.1 million people</title>
+    <link href="https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/" rel="alternate"/>
+    <id>urn:ai-security-digest:58f4d3493225aaf3</id>
+    <published>2026-12-24T20:35:45Z</published>
+    <updated>2026-12-24T20:35:45Z</updated>
+    <content type="html">&lt;p&gt;Singapore&amp;#x27;s NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country&amp;#x27;s health minister indicating that threat actors may have used AI tools in the attack. [.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
-      <title>piyolog</title>
+      <title>Bleeping Computer</title>
     </source>
   </entry>
   <entry>
-    <title>Behind the prompts: What agentic attackers’ own conversations reveal</title>
-    <link href="https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/" rel="alternate"/>
-    <id>urn:ai-security-digest:2ad78352372629f6</id>
-    <published>2026-12-23T22:22:29Z</published>
-    <updated>2026-12-23T22:22:29Z</updated>
-    <content type="html">&lt;p&gt;AI-powered attacks are getting cheaper, but they&amp;#x27;re not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Be&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Microsoft Security Blog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;vendor&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="vendor"/>
-    <source>
-      <title>Microsoft Security Blog</title>
-    </source>
-  </entry>
-  <entry>
-    <title>MoneyGram agrees to $5 million settlement after 2024 cyberattack</title>
-    <link href="https://therecord.media/moneygram-new-york-state-5-million-settlement" rel="alternate"/>
-    <id>urn:ai-security-digest:31a63791d215f879</id>
-    <published>2026-12-23T21:25:00Z</published>
-    <updated>2026-12-23T21:25:00Z</updated>
-    <content type="html">&lt;p&gt;New York state&amp;#x27;s Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the laws&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>The Record by Recorded Future</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
-    <link href="https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html" rel="alternate"/>
-    <id>urn:ai-security-digest:97dd3880847afd9a</id>
-    <published>2026-12-23T19:36:16Z</published>
-    <updated>2026-12-23T19:36:16Z</updated>
-    <content type="html">&lt;p&gt;Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was laun&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers</title>
+    <link href="https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html" rel="alternate"/>
+    <id>urn:ai-security-digest:d99f24c7d7d13030</id>
+    <published>2026-12-24T16:02:30Z</published>
+    <updated>2026-12-24T16:02:30Z</updated>
+    <content type="html">&lt;p&gt;PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artifi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Hacker News</title>
     </source>
   </entry>
   <entry>
-    <title>W3C resets all account passwords after hackers breach its systems</title>
-    <link href="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/" rel="alternate"/>
-    <id>urn:ai-security-digest:fd56b5cbea44658e</id>
-    <published>2026-12-23T18:33:14Z</published>
-    <updated>2026-12-23T18:33:14Z</updated>
-    <content type="html">&lt;p&gt;The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals</title>
+    <link href="https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html" rel="alternate"/>
+    <id>urn:ai-security-digest:355e25057fd518ae</id>
+    <published>2026-12-24T14:09:37Z</published>
+    <updated>2026-12-24T14:09:37Z</updated>
+    <content type="html">&lt;p&gt;The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that&amp;#x27;s part of a much broader operation that spans more than 300 p&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Hacker News</title>
+    </source>
+  </entry>
+  <entry>
+    <title>ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories</title>
+    <link href="https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html" rel="alternate"/>
+    <id>urn:ai-security-digest:08ed2dd594a42345</id>
+    <published>2026-12-24T14:06:20Z</published>
+    <updated>2026-12-24T14:06:20Z</updated>
+    <content type="html">&lt;p&gt;A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom&amp;#x27;s confidential tip line seem to have k&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Hacker News</title>
+    </source>
+  </entry>
+  <entry>
+    <title>PaperCut NG, MF servers targeted in AI-assisted zero-day attacks</title>
+    <link href="https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/" rel="alternate"/>
+    <id>urn:ai-security-digest:af18d1c017e4f059</id>
+    <published>2026-12-24T13:02:50Z</published>
+    <updated>2026-12-24T13:02:50Z</updated>
+    <content type="html">&lt;p&gt;Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>Bleeping Computer</title>

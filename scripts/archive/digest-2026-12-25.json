@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Singapore healthcare data breach impacts 1.1 million people",
+    "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-24T20:35:45+00:00",
+    "summary_ja": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [.",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "source": "The Hacker News",
+    "published": "2026-12-24T16:02:30+00:00",
+    "summary_ja": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artifi",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "source": "The Hacker News",
+    "published": "2026-12-24T14:09:37+00:00",
+    "summary_ja": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 p",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "source": "The Hacker News",
+    "published": "2026-12-24T14:06:20+00:00",
+    "summary_ja": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have k",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-24T13:02:50+00:00",
+    "summary_ja": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+    "tags": [
+      "news"
+    ]
+  }
+]
