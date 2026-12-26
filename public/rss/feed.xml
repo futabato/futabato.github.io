@@ -3,70 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-25T02:53:01Z</updated>
+  <updated>2026-12-26T02:44:11Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>Singapore healthcare data breach impacts 1.1 million people</title>
-    <link href="https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/" rel="alternate"/>
-    <id>urn:ai-security-digest:58f4d3493225aaf3</id>
-    <published>2026-12-24T20:35:45Z</published>
-    <updated>2026-12-24T20:35:45Z</updated>
-    <content type="html">&lt;p&gt;Singapore&amp;#x27;s NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country&amp;#x27;s health minister indicating that threat actors may have used AI tools in the attack. [.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>Bleeping Computer</title>
-    </source>
-  </entry>
-  <entry>
-    <title>PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers</title>
-    <link href="https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html" rel="alternate"/>
-    <id>urn:ai-security-digest:d99f24c7d7d13030</id>
-    <published>2026-12-24T16:02:30Z</published>
-    <updated>2026-12-24T16:02:30Z</updated>
-    <content type="html">&lt;p&gt;PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artifi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</title>
+    <link href="https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html" rel="alternate"/>
+    <id>urn:ai-security-digest:b06e0d0936265cd6</id>
+    <published>2026-12-25T18:28:52Z</published>
+    <updated>2026-12-25T18:28:52Z</updated>
+    <content type="html">&lt;p&gt;Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university&amp;#x27;s network as attack infrastructure to target Wo&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Hacker News</title>
     </source>
   </entry>
   <entry>
-    <title>Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals</title>
-    <link href="https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html" rel="alternate"/>
-    <id>urn:ai-security-digest:355e25057fd518ae</id>
-    <published>2026-12-24T14:09:37Z</published>
-    <updated>2026-12-24T14:09:37Z</updated>
-    <content type="html">&lt;p&gt;The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that&amp;#x27;s part of a much broader operation that spans more than 300 p&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds</title>
+    <link href="https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html" rel="alternate"/>
+    <id>urn:ai-security-digest:29356c40f4d45a35</id>
+    <published>2026-12-25T17:19:21Z</published>
+    <updated>2026-12-25T17:19:21Z</updated>
+    <content type="html">&lt;p&gt;Attackers exploited a bug in Coinbase&amp;#x27;s deposit processing today to steal the cryptocurrency exchange&amp;#x27;s own money, the company said. It called the loss &amp;quot;a small amount&amp;quot; of corporate cash and said the &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Hacker News</title>
     </source>
   </entry>
   <entry>
-    <title>ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories</title>
-    <link href="https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html" rel="alternate"/>
-    <id>urn:ai-security-digest:08ed2dd594a42345</id>
-    <published>2026-12-24T14:06:20Z</published>
-    <updated>2026-12-24T14:06:20Z</updated>
-    <content type="html">&lt;p&gt;A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom&amp;#x27;s confidential tip line seem to have k&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version</title>
+    <link href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html" rel="alternate"/>
+    <id>urn:ai-security-digest:6db379bbc81eb79d</id>
+    <published>2026-12-25T15:53:47Z</published>
+    <updated>2026-12-25T15:53:47Z</updated>
+    <content type="html">&lt;p&gt;Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Hacker News</title>
     </source>
   </entry>
   <entry>
-    <title>PaperCut NG, MF servers targeted in AI-assisted zero-day attacks</title>
-    <link href="https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/" rel="alternate"/>
-    <id>urn:ai-security-digest:af18d1c017e4f059</id>
-    <published>2026-12-24T13:02:50Z</published>
-    <updated>2026-12-24T13:02:50Z</updated>
-    <content type="html">&lt;p&gt;Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track</title>
+    <link href="https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html" rel="alternate"/>
+    <id>urn:ai-security-digest:b53c2986a4bf29d6</id>
+    <published>2026-12-25T09:15:38Z</published>
+    <updated>2026-12-25T09:15:38Z</updated>
+    <content type="html">&lt;p&gt;An nginx server that rejected a client&amp;#x27;s certificate accepted the same client&amp;#x27;s next request, because the failed first attempt had changed which certificate authorities the server trusted. The result,&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
-      <title>Bleeping Computer</title>
+      <title>The Hacker News</title>
+    </source>
+  </entry>
+  <entry>
+    <title>iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap</title>
+    <link href="https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html" rel="alternate"/>
+    <id>urn:ai-security-digest:959925edd58a1037</id>
+    <published>2026-12-25T06:53:34Z</published>
+    <updated>2026-12-25T06:53:34Z</updated>
+    <content type="html">&lt;p&gt;A certificate flaw in iOS let a nearby attacker pose as an iPhone&amp;#x27;s owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Hacker News</title>
     </source>
   </entry>
 </feed>
