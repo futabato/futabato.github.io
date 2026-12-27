@@ -1,0 +1,52 @@
+[
+  {
+    "title": "AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた",
+    "link": "https://piyolog.hatenadiary.jp/entry/2026/12/27/020600",
+    "source": "piyolog",
+    "published": "2026-12-26T17:06:00+00:00",
+    "summary_ja": "2026年10月31日、GoogleはAIエージェントを使う攻撃のフレームワークを扱う記事の題名に「Agentic Offensive Frameworks」の語を使いました。略語の「AOF」とともに公的機関や企業の文書でも使われていますが、意図や指す対象は組織によって異なります。ここでは関連する情報をまとめます。 AOFとは何か AOF(Agentic Offensive Framework)は",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-26T16:49:38+00:00",
+    "summary_ja": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "source": "The Hacker News",
+    "published": "2026-12-26T08:47:44+00:00",
+    "summary_ja": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+    "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "source": "The Hacker News",
+    "published": "2026-12-26T06:46:11+00:00",
+    "summary_ja": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to li",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Quoting Sholto Douglas, Anthropic",
+    "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+    "source": "Simon Willison's Weblog",
+    "published": "2026-12-26T05:10:47+00:00",
+    "summary_ja": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see",
+    "tags": [
+      "ai_commentary"
+    ]
+  }
+]

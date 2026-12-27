@@ -3,70 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-26T02:44:11Z</updated>
+  <updated>2026-12-27T02:12:50Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</title>
-    <link href="https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html" rel="alternate"/>
-    <id>urn:ai-security-digest:b06e0d0936265cd6</id>
-    <published>2026-12-25T18:28:52Z</published>
-    <updated>2026-12-25T18:28:52Z</updated>
-    <content type="html">&lt;p&gt;Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university&amp;#x27;s network as attack infrastructure to target Wo&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた</title>
+    <link href="https://piyolog.hatenadiary.jp/entry/2026/12/27/020600" rel="alternate"/>
+    <id>urn:ai-security-digest:359b08a5f895b76b</id>
+    <published>2026-12-26T17:06:00Z</published>
+    <updated>2026-12-26T17:06:00Z</updated>
+    <content type="html">&lt;p&gt;2026年10月31日、GoogleはAIエージェントを使う攻撃のフレームワークを扱う記事の題名に「Agentic Offensive Frameworks」の語を使いました。略語の「AOF」とともに公的機関や企業の文書でも使われていますが、意図や指す対象は組織によって異なります。ここでは関連する情報をまとめます。 AOFとは何か AOF(Agentic Offensive Framework)は&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; piyolog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>piyolog</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack</title>
+    <link href="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/" rel="alternate"/>
+    <id>urn:ai-security-digest:d83bcec0872da022</id>
+    <published>2026-12-26T16:49:38Z</published>
+    <updated>2026-12-26T16:49:38Z</updated>
+    <content type="html">&lt;p&gt;Florida healthcare system Orlando Health has confirmed that it&amp;#x27;s recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>Bleeping Computer</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs</title>
+    <link href="https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html" rel="alternate"/>
+    <id>urn:ai-security-digest:e2f7fc1710f01712</id>
+    <published>2026-12-26T08:47:44Z</published>
+    <updated>2026-12-26T08:47:44Z</updated>
+    <content type="html">&lt;p&gt;Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a &amp;quot;limited number&amp;quot; of customers&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Hacker News</title>
     </source>
   </entry>
   <entry>
-    <title>Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds</title>
-    <link href="https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html" rel="alternate"/>
-    <id>urn:ai-security-digest:29356c40f4d45a35</id>
-    <published>2026-12-25T17:19:21Z</published>
-    <updated>2026-12-25T17:19:21Z</updated>
-    <content type="html">&lt;p&gt;Attackers exploited a bug in Coinbase&amp;#x27;s deposit processing today to steal the cryptocurrency exchange&amp;#x27;s own money, the company said. It called the loss &amp;quot;a small amount&amp;quot; of corporate cash and said the &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data</title>
+    <link href="https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html" rel="alternate"/>
+    <id>urn:ai-security-digest:ae7e46dbea821d3f</id>
+    <published>2026-12-26T06:46:11Z</published>
+    <updated>2026-12-26T06:46:11Z</updated>
+    <content type="html">&lt;p&gt;Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to li&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Hacker News</title>
     </source>
   </entry>
   <entry>
-    <title>Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version</title>
-    <link href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html" rel="alternate"/>
-    <id>urn:ai-security-digest:6db379bbc81eb79d</id>
-    <published>2026-12-25T15:53:47Z</published>
-    <updated>2026-12-25T15:53:47Z</updated>
-    <content type="html">&lt;p&gt;Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
+    <title>Quoting Sholto Douglas, Anthropic</title>
+    <link href="https://simonwillison.net/2026/Dec/26/sholto-douglas/" rel="alternate"/>
+    <id>urn:ai-security-digest:421042f0916d81e4</id>
+    <published>2026-12-26T05:10:47Z</published>
+    <updated>2026-12-26T05:10:47Z</updated>
+    <content type="html">&lt;p&gt;5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="ai_commentary"/>
     <source>
-      <title>The Hacker News</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track</title>
-    <link href="https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html" rel="alternate"/>
-    <id>urn:ai-security-digest:b53c2986a4bf29d6</id>
-    <published>2026-12-25T09:15:38Z</published>
-    <updated>2026-12-25T09:15:38Z</updated>
-    <content type="html">&lt;p&gt;An nginx server that rejected a client&amp;#x27;s certificate accepted the same client&amp;#x27;s next request, because the failed first attempt had changed which certificate authorities the server trusted. The result,&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>The Hacker News</title>
-    </source>
-  </entry>
-  <entry>
-    <title>iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap</title>
-    <link href="https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html" rel="alternate"/>
-    <id>urn:ai-security-digest:959925edd58a1037</id>
-    <published>2026-12-25T06:53:34Z</published>
-    <updated>2026-12-25T06:53:34Z</updated>
-    <content type="html">&lt;p&gt;A certificate flaw in iOS let a nearby attacker pose as an iPhone&amp;#x27;s owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>The Hacker News</title>
+      <title>Simon Willison's Weblog</title>
     </source>
   </entry>
 </feed>
