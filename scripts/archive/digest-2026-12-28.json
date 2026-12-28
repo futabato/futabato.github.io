@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-27T16:40:59+00:00",
+    "summary_ja": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-27T15:37:46+00:00",
+    "summary_ja": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Endings and Beginnings",
+    "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+    "source": "Simon Willison's Weblog",
+    "published": "2026-12-27T11:54:04+00:00",
+    "summary_ja": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern th",
+    "tags": [
+      "ai_commentary"
+    ]
+  }
+]
