@@ -3,46 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-28T02:38:34Z</updated>
+  <updated>2026-12-29T04:32:20Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>Vodafone data breach exposes banking details of some UK customers</title>
-    <link href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/" rel="alternate"/>
-    <id>urn:ai-security-digest:38569d1f2dc8e07e</id>
-    <published>2026-12-27T16:40:59Z</published>
-    <updated>2026-12-27T16:40:59Z</updated>
-    <content type="html">&lt;p&gt;Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server</title>
+    <link href="https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html" rel="alternate"/>
+    <id>urn:ai-security-digest:cd012c811f7ff589</id>
+    <published>2026-12-29T03:01:25Z</published>
+    <updated>2026-12-29T03:01:25Z</updated>
+    <content type="html">&lt;p&gt;Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of at&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Hacker News</title>
+    </source>
+  </entry>
+  <entry>
+    <title>HaloPSA urges self-hosted users to go offline amid zero-day attacks</title>
+    <link href="https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/" rel="alternate"/>
+    <id>urn:ai-security-digest:88d1867898fb0b68</id>
+    <published>2026-12-28T19:59:35Z</published>
+    <updated>2026-12-28T19:59:35Z</updated>
+    <content type="html">&lt;p&gt;Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>Bleeping Computer</title>
     </source>
   </entry>
   <entry>
-    <title>Rogers warns of data breach impacting internet and TV customers</title>
-    <link href="https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/" rel="alternate"/>
-    <id>urn:ai-security-digest:f3a6a4f5a1c8a7d8</id>
-    <published>2026-12-27T15:37:46Z</published>
-    <updated>2026-12-27T15:37:46Z</updated>
-    <content type="html">&lt;p&gt;Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Cyberattack disrupts access to hundreds of scientific journals</title>
+    <link href="https://therecord.media/cyberattack-disrupts-access-to-science-journals" rel="alternate"/>
+    <id>urn:ai-security-digest:42e497a13746593b</id>
+    <published>2026-12-28T18:59:00Z</published>
+    <updated>2026-12-28T18:59:00Z</updated>
+    <content type="html">&lt;p&gt;Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
-      <title>Bleeping Computer</title>
+      <title>The Record by Recorded Future</title>
     </source>
   </entry>
   <entry>
-    <title>Endings and Beginnings</title>
-    <link href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/" rel="alternate"/>
-    <id>urn:ai-security-digest:0a8fe079a7b55dc6</id>
-    <published>2026-12-27T11:54:04Z</published>
-    <updated>2026-12-27T11:54:04Z</updated>
-    <content type="html">&lt;p&gt;Endings and Beginnings Armin Ronacher&amp;#x27;s end-of-year review of the current state of agentic engineering and what needs to come next. There&amp;#x27;s a lot to think about in this one. I share Armin&amp;#x27;s concern th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="ai_commentary"/>
+    <title>Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees</title>
+    <link href="https://therecord.media/cyberattack-targets-hamburg-hacker-conference" rel="alternate"/>
+    <id>urn:ai-security-digest:9bcaf571f7b7e7c4</id>
+    <published>2026-12-28T17:15:00Z</published>
+    <updated>2026-12-28T17:15:00Z</updated>
+    <content type="html">&lt;p&gt;The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
     <source>
-      <title>Simon Willison's Weblog</title>
+      <title>The Record by Recorded Future</title>
+    </source>
+  </entry>
+  <entry>
+    <title>⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More</title>
+    <link href="https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html" rel="alternate"/>
+    <id>urn:ai-security-digest:38d99e058ae28099</id>
+    <published>2026-12-28T17:00:39Z</published>
+    <updated>2026-12-28T17:00:39Z</updated>
+    <content type="html">&lt;p&gt;Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone&amp;#x27;s been digging through the board&amp;#x27;s emails for bank details. Would you have guessed a bug in the to&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Hacker News</title>
     </source>
   </entry>
 </feed>
