@@ -3,70 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-29T04:32:20Z</updated>
+  <updated>2026-12-30T03:14:26Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server</title>
-    <link href="https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html" rel="alternate"/>
-    <id>urn:ai-security-digest:cd012c811f7ff589</id>
-    <published>2026-12-29T03:01:25Z</published>
-    <updated>2026-12-29T03:01:25Z</updated>
-    <content type="html">&lt;p&gt;Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of at&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
+    <title>Jarvis</title>
+    <link href="https://simonwillison.net/2026/Dec/30/jarvis/" rel="alternate"/>
+    <id>urn:ai-security-digest:59c1b16195d77b68</id>
+    <published>2026-12-30T01:28:11Z</published>
+    <updated>2026-12-30T01:28:11Z</updated>
+    <content type="html">&lt;p&gt;Using OpenAI&amp;#x27;s Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I&amp;#x27;ve ever&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="ai_commentary"/>
     <source>
-      <title>The Hacker News</title>
+      <title>Simon Willison's Weblog</title>
     </source>
   </entry>
   <entry>
-    <title>HaloPSA urges self-hosted users to go offline amid zero-day attacks</title>
-    <link href="https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/" rel="alternate"/>
-    <id>urn:ai-security-digest:88d1867898fb0b68</id>
-    <published>2026-12-28T19:59:35Z</published>
-    <updated>2026-12-28T19:59:35Z</updated>
-    <content type="html">&lt;p&gt;Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Quoting Amos Wenger</title>
+    <link href="https://simonwillison.net/2026/Dec/30/amos-wenger/" rel="alternate"/>
+    <id>urn:ai-security-digest:dbb425f7bc498014</id>
+    <published>2026-12-30T01:19:23Z</published>
+    <updated>2026-12-30T01:19:23Z</updated>
+    <content type="html">&lt;p&gt;I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="ai_commentary"/>
+    <source>
+      <title>Simon Willison's Weblog</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Wyoming latest state to declare state of emergency after series of cyber intrusions</title>
+    <link href="https://therecord.media/wyoming-state-government-cyberattacks" rel="alternate"/>
+    <id>urn:ai-security-digest:6d4f63d751ec103b</id>
+    <published>2026-12-29T21:19:00Z</published>
+    <updated>2026-12-29T21:19:00Z</updated>
+    <content type="html">&lt;p&gt;The director of Wyoming&amp;#x27;s Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>The Record by Recorded Future</title>
+    </source>
+  </entry>
+  <entry>
+    <title>PaperCut patches seven flaws exploited in zero-day attacks</title>
+    <link href="https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/" rel="alternate"/>
+    <id>urn:ai-security-digest:4366badecf792280</id>
+    <published>2026-12-29T20:36:45Z</published>
+    <updated>2026-12-29T20:36:45Z</updated>
+    <content type="html">&lt;p&gt;PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>Bleeping Computer</title>
     </source>
   </entry>
   <entry>
-    <title>Cyberattack disrupts access to hundreds of scientific journals</title>
-    <link href="https://therecord.media/cyberattack-disrupts-access-to-science-journals" rel="alternate"/>
-    <id>urn:ai-security-digest:42e497a13746593b</id>
-    <published>2026-12-28T18:59:00Z</published>
-    <updated>2026-12-28T18:59:00Z</updated>
-    <content type="html">&lt;p&gt;Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
+    <title>Datasette video advent calendar retrospective</title>
+    <link href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/" rel="alternate"/>
+    <id>urn:ai-security-digest:b52f3959d2476ee5</id>
+    <published>2026-12-29T20:24:35Z</published>
+    <updated>2026-12-29T20:24:35Z</updated>
+    <content type="html">&lt;p&gt;From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="ai_commentary"/>
     <source>
-      <title>The Record by Recorded Future</title>
-    </source>
-  </entry>
-  <entry>
-    <title>Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees</title>
-    <link href="https://therecord.media/cyberattack-targets-hamburg-hacker-conference" rel="alternate"/>
-    <id>urn:ai-security-digest:9bcaf571f7b7e7c4</id>
-    <published>2026-12-28T17:15:00Z</published>
-    <updated>2026-12-28T17:15:00Z</updated>
-    <content type="html">&lt;p&gt;The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>The Record by Recorded Future</title>
-    </source>
-  </entry>
-  <entry>
-    <title>⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More</title>
-    <link href="https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html" rel="alternate"/>
-    <id>urn:ai-security-digest:38d99e058ae28099</id>
-    <published>2026-12-28T17:00:39Z</published>
-    <updated>2026-12-28T17:00:39Z</updated>
-    <content type="html">&lt;p&gt;Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone&amp;#x27;s been digging through the board&amp;#x27;s emails for bank details. Would you have guessed a bug in the to&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>The Hacker News</title>
+      <title>Simon Willison's Weblog</title>
     </source>
   </entry>
 </feed>
