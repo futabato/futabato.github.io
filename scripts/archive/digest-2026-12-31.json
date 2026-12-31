@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+    "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+    "source": "The Hacker News",
+    "published": "2026-12-31T01:18:44+00:00",
+    "summary_ja": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the busine",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "source": "The Hacker News",
+    "published": "2026-12-31T01:14:13+00:00",
+    "summary_ja": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an ",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-30T22:47:28+00:00",
+    "summary_ja": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, soft",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+    "source": "Microsoft Security Blog",
+    "published": "2026-12-30T21:00:00+00:00",
+    "summary_ja": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft ",
+    "tags": [
+      "vendor"
+    ]
+  },
+  {
+    "title": "Rhode Island cancels New Year court dates after cyberattack",
+    "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+    "source": "The Record by Recorded Future",
+    "published": "2026-12-30T19:55:00+00:00",
+    "summary_ja": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+    "tags": [
+      "news"
+    ]
+  }
+]
