@@ -1,0 +1,52 @@
+[
+  {
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "source": "The Hacker News",
+    "published": "2027-01-01T02:03:26+00:00",
+    "summary_ja": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build the",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-31T20:56:54+00:00",
+    "summary_ja": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intellige",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+    "source": "Microsoft Security Blog",
+    "published": "2026-12-31T20:00:00+00:00",
+    "summary_ja": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cyb",
+    "tags": [
+      "vendor"
+    ]
+  },
+  {
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-31T16:14:11+00:00",
+    "summary_ja": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "source": "Bleeping Computer",
+    "published": "2026-12-31T15:49:47+00:00",
+    "summary_ja": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+    "tags": [
+      "news"
+    ]
+  }
+]

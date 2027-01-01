@@ -3,70 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2026-12-31T03:23:37Z</updated>
+  <updated>2027-01-01T03:29:54Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts</title>
-    <link href="https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html" rel="alternate"/>
-    <id>urn:ai-security-digest:04d40ad366e0b0af</id>
-    <published>2026-12-31T01:18:44Z</published>
-    <updated>2026-12-31T01:18:44Z</updated>
-    <content type="html">&lt;p&gt;Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to &amp;quot;copy information from the system where we keep our customer records,&amp;quot; the busine&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories</title>
+    <link href="https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html" rel="alternate"/>
+    <id>urn:ai-security-digest:466411540763a744</id>
+    <published>2027-01-01T02:03:26Z</published>
+    <updated>2027-01-01T02:03:26Z</updated>
+    <content type="html">&lt;p&gt;Some of the software showing up in this week&amp;#x27;s crime reports is stuff you&amp;#x27;d happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build the&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Hacker News</title>
     </source>
   </entry>
   <entry>
-    <title>AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure</title>
-    <link href="https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html" rel="alternate"/>
-    <id>urn:ai-security-digest:2dc73d200a53e785</id>
-    <published>2026-12-31T01:14:13Z</published>
-    <updated>2026-12-31T01:14:13Z</updated>
-    <content type="html">&lt;p&gt;An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
-    <source>
-      <title>The Hacker News</title>
-    </source>
-  </entry>
-  <entry>
-    <title>NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</title>
-    <link href="https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/" rel="alternate"/>
-    <id>urn:ai-security-digest:3fee2b81669429e6</id>
-    <published>2026-12-30T22:47:28Z</published>
-    <updated>2026-12-30T22:47:28Z</updated>
-    <content type="html">&lt;p&gt;The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, soft&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Virginia declares state of emergency over escalating AI cyberattacks</title>
+    <link href="https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/" rel="alternate"/>
+    <id>urn:ai-security-digest:5fa0e04f46aef0cd</id>
+    <published>2026-12-31T20:56:54Z</published>
+    <updated>2026-12-31T20:56:54Z</updated>
+    <content type="html">&lt;p&gt;Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intellige&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>Bleeping Computer</title>
     </source>
   </entry>
   <entry>
-    <title>Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks</title>
-    <link href="https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/" rel="alternate"/>
-    <id>urn:ai-security-digest:d08a695ee97c84cb</id>
-    <published>2026-12-30T21:00:00Z</published>
-    <updated>2026-12-30T21:00:00Z</updated>
-    <content type="html">&lt;p&gt;Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft &lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Microsoft Security Blog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;vendor&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash</title>
+    <link href="https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/" rel="alternate"/>
+    <id>urn:ai-security-digest:b3539e622f7b96aa</id>
+    <published>2026-12-31T20:00:00Z</published>
+    <updated>2026-12-31T20:00:00Z</updated>
+    <content type="html">&lt;p&gt;AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cyb&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Microsoft Security Blog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;vendor&lt;/span&gt; &lt;/p&gt;</content>
     <category term="vendor"/>
     <source>
       <title>Microsoft Security Blog</title>
     </source>
   </entry>
   <entry>
-    <title>Rhode Island cancels New Year court dates after cyberattack</title>
-    <link href="https://therecord.media/rhode-island-cancels-court-dates-after-incident" rel="alternate"/>
-    <id>urn:ai-security-digest:6e6066bdab6cfdb0</id>
-    <published>2026-12-30T19:55:00Z</published>
-    <updated>2026-12-30T19:55:00Z</updated>
-    <content type="html">&lt;p&gt;The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Record by Recorded Future&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Anthropic confirms failed cyberattacks amid Google AI breach</title>
+    <link href="https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/" rel="alternate"/>
+    <id>urn:ai-security-digest:58c9aaacdb16caa3</id>
+    <published>2026-12-31T16:14:11Z</published>
+    <updated>2026-12-31T16:14:11Z</updated>
+    <content type="html">&lt;p&gt;Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
-      <title>The Record by Recorded Future</title>
+      <title>Bleeping Computer</title>
+    </source>
+  </entry>
+  <entry>
+    <title>Vail Resorts data breach exposed personal info of 8.9 million guests</title>
+    <link href="https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/" rel="alternate"/>
+    <id>urn:ai-security-digest:58bff2b7022783af</id>
+    <published>2026-12-31T15:49:47Z</published>
+    <updated>2026-12-31T15:49:47Z</updated>
+    <content type="html">&lt;p&gt;Nearly 9 million email addresses from Vail Resorts&amp;#x27; systems have been leaked after the Inception extortion gang published stolen data. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
+    <source>
+      <title>Bleeping Computer</title>
     </source>
   </entry>
 </feed>
