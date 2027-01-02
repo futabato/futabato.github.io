@@ -1,0 +1,52 @@
+[
+  {
+    "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "source": "The Hacker News",
+    "published": "2027-01-02T01:52:58+00:00",
+    "summary_ja": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report U",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "source": "Simon Willison's Weblog",
+    "published": "2027-01-01T23:58:18+00:00",
+    "summary_ja": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software develop",
+    "tags": [
+      "ai_commentary"
+    ]
+  },
+  {
+    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "source": "The Hacker News",
+    "published": "2027-01-01T11:30:00+00:00",
+    "summary_ja": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical p",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "source": "The Hacker News",
+    "published": "2027-01-01T11:20:28+00:00",
+    "summary_ja": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo a",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "source": "The Hacker News",
+    "published": "2027-01-01T07:02:29+00:00",
+    "summary_ja": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applic",
+    "tags": [
+      "news"
+    ]
+  }
+]

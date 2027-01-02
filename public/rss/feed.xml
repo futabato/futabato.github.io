@@ -3,70 +3,70 @@
   <title>AI Security Daily Digest</title>
   <subtitle>AIセキュリティに関する日次ニュースダイジェスト - 研究・ニュース・政策動向を自動収集・要約</subtitle>
   <id>https://futabato.github.io/rss/</id>
-  <updated>2027-01-01T03:29:54Z</updated>
+  <updated>2027-01-02T03:03:45Z</updated>
   <link rel="self" href="https://futabato.github.io/rss/feed.xml"/>
   <link rel="alternate" href="https://futabato.github.io/rss/"/>
   <author>
     <name>AI Security Digest Bot</name>
   </author>
   <entry>
-    <title>ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories</title>
-    <link href="https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html" rel="alternate"/>
-    <id>urn:ai-security-digest:466411540763a744</id>
-    <published>2027-01-01T02:03:26Z</published>
-    <updated>2027-01-01T02:03:26Z</updated>
-    <content type="html">&lt;p&gt;Some of the software showing up in this week&amp;#x27;s crime reports is stuff you&amp;#x27;d happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build the&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction</title>
+    <link href="https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html" rel="alternate"/>
+    <id>urn:ai-security-digest:139acd1180ef1a2e</id>
+    <published>2027-01-02T01:52:58Z</published>
+    <updated>2027-01-02T01:52:58Z</updated>
+    <content type="html">&lt;p&gt;The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple&amp;#x27;s Safari web browser, according to new findings from iVerify and Report U&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
       <title>The Hacker News</title>
     </source>
   </entry>
   <entry>
-    <title>Virginia declares state of emergency over escalating AI cyberattacks</title>
-    <link href="https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/" rel="alternate"/>
-    <id>urn:ai-security-digest:5fa0e04f46aef0cd</id>
-    <published>2026-12-31T20:56:54Z</published>
-    <updated>2026-12-31T20:56:54Z</updated>
-    <content type="html">&lt;p&gt;Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intellige&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="news"/>
+    <title>2026 in LLMs: The year of tools in a loop</title>
+    <link href="https://simonwillison.net/2027/Jan/1/2026-in-llms/" rel="alternate"/>
+    <id>urn:ai-security-digest:48c651256a39aa02</id>
+    <published>2027-01-01T23:58:18Z</published>
+    <updated>2027-01-01T23:58:18Z</updated>
+    <content type="html">&lt;p&gt;2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software develop&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Simon Willison&amp;#x27;s Weblog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;ai_commentary&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="ai_commentary"/>
     <source>
-      <title>Bleeping Computer</title>
+      <title>Simon Willison's Weblog</title>
     </source>
   </entry>
   <entry>
-    <title>Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash</title>
-    <link href="https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/" rel="alternate"/>
-    <id>urn:ai-security-digest:b3539e622f7b96aa</id>
-    <published>2026-12-31T20:00:00Z</published>
-    <updated>2026-12-31T20:00:00Z</updated>
-    <content type="html">&lt;p&gt;AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cyb&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Microsoft Security Blog&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;vendor&lt;/span&gt; &lt;/p&gt;</content>
-    <category term="vendor"/>
+    <title>AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count</title>
+    <link href="https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html" rel="alternate"/>
+    <id>urn:ai-security-digest:f70d61ed017db5a8</id>
+    <published>2027-01-01T11:30:00Z</published>
+    <updated>2027-01-01T11:30:00Z</updated>
+    <content type="html">&lt;p&gt;Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical p&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <category term="news"/>
     <source>
-      <title>Microsoft Security Blog</title>
+      <title>The Hacker News</title>
     </source>
   </entry>
   <entry>
-    <title>Anthropic confirms failed cyberattacks amid Google AI breach</title>
-    <link href="https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/" rel="alternate"/>
-    <id>urn:ai-security-digest:58c9aaacdb16caa3</id>
-    <published>2026-12-31T16:14:11Z</published>
-    <updated>2026-12-31T16:14:11Z</updated>
-    <content type="html">&lt;p&gt;Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates</title>
+    <link href="https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html" rel="alternate"/>
+    <id>urn:ai-security-digest:11c38d95ae146e62</id>
+    <published>2027-01-01T11:20:28Z</published>
+    <updated>2027-01-01T11:20:28Z</updated>
+    <content type="html">&lt;p&gt;ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own &amp;quot;Hugging Face moment&amp;quot; after artificial intelligence (AI) agents associated with its Neo a&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
-      <title>Bleeping Computer</title>
+      <title>The Hacker News</title>
     </source>
   </entry>
   <entry>
-    <title>Vail Resorts data breach exposed personal info of 8.9 million guests</title>
-    <link href="https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/" rel="alternate"/>
-    <id>urn:ai-security-digest:58bff2b7022783af</id>
-    <published>2026-12-31T15:49:47Z</published>
-    <updated>2026-12-31T15:49:47Z</updated>
-    <content type="html">&lt;p&gt;Nearly 9 million email addresses from Vail Resorts&amp;#x27; systems have been leaked after the Inception extortion gang published stolen data. [...]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Bleeping Computer&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
+    <title>Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets</title>
+    <link href="https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html" rel="alternate"/>
+    <id>urn:ai-security-digest:98d3e29258be9eec</id>
+    <published>2027-01-01T07:02:29Z</published>
+    <updated>2027-01-01T07:02:29Z</updated>
+    <content type="html">&lt;p&gt;Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applic&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Hacker News&lt;/p&gt;&lt;p&gt;&lt;span class="tag"&gt;news&lt;/span&gt; &lt;/p&gt;</content>
     <category term="news"/>
     <source>
-      <title>Bleeping Computer</title>
+      <title>The Hacker News</title>
     </source>
   </entry>
 </feed>
